@@ -1,0 +1,1492 @@
+{
+  "version": 1,
+  "language": "de",
+  "_schema": {
+    "id": "unique id, psalm_N or quote_NNN",
+    "type": "psalm | quote",
+    "number": "psalm number (psalms only)",
+    "title": "display title (psalms: theme; quotes: author)",
+    "text": "the content",
+    "date": "OPTIONAL recurring day MM-DD, e.g. 12-25 for Christmas. Entry is shown ONLY on this day every year.",
+    "dates": "OPTIONAL list of explicit days YYYY-MM-DD for moving feasts, e.g. Karfreitag: [\"2026-04-03\", \"2027-03-26\"]"
+  },
+  "anker": [
+    {
+      "id": "psalm_1",
+      "type": "psalm",
+      "number": 1,
+      "title": "DER WEG DES FROMMEN...",
+      "text": "Wohl dem, der nicht wandelt im Rat der Gottlosen\nnoch tritt auf den Weg der Sünder noch sitzt, wo die Spötter sitzen,\nsondern hat Lust am Gesetz des Herrn und sinnt über seinem Gesetz Tag und Nacht!\n\nDer ist wie ein Baum, gepflanzt an den Wasserbächen,\nder seine Frucht bringt zu seiner Zeit, und seine Blätter verwelken nicht. Und was er macht, das gerät wohl.\n\nAber so sind die Gottlosen nicht, sondern wie Spreu, die der Wind verstreut.\n\nDarum bestehen die Gottlosen nicht im Gericht noch die Sünder in der Gemeinde der Gerechten.\n\nDenn der Herr kennt den Weg der Gerechten, aber der Gottlosen Weg vergeht."
+    },
+    {
+      "id": "psalm_2",
+      "type": "psalm",
+      "number": 2,
+      "title": "GOTTES SIEG UND...",
+      "text": "Warum toben die Völker und murren die Nationen so vergeblich?\n\nDie Könige der Erde lehnen sich auf,\nund die Herren halten Rat miteinander wider den Herrn und seinen Gesalbten:\n\n»Lasset uns zerreißen ihre Bande und von uns werfen ihre Stricke!«\n\nAber der im Himmel wohnt, lachet ihrer, und der Herr spottet ihrer.\n\nEinst wird er mit ihnen reden in seinem Zorn, und mit seinem Grimm wird er sie schrecken:\n\n»Ich aber habe meinen König eingesetzt auf meinem heiligen Berg Zion.«\n\nKundtun will ich den Ratschluss des Herrn. Er hat zu mir gesagt: »Du bist mein Sohn, heute habe ich dich gezeugt.\n\nBitte mich, so will ich dir Völker zum Erbe geben und der Welt Enden zum Eigentum.\n\nDu sollst sie mit einem eisernen Zepter zerschlagen, wie Töpfe sollst du sie zerschmeißen.«\n\nSo seid nun verständig, ihr Könige, und lasst euch warnen, ihr Richter auf Erden!\n\nDienet dem Herrn mit Furcht und freut euch mit Zittern.\n\nKüsst den Sohn, dass er nicht zürne und ihr umkommt auf dem Wege; denn sein Zorn wird bald entbrennen. Wohl allen, die auf ihn trauen!"
+    },
+    {
+      "id": "psalm_3",
+      "type": "psalm",
+      "number": 3,
+      "title": "MORGENLIED IN...",
+      "text": "Ach, Herr, wie sind meiner Feinde so viel und erheben sich so viele wider mich!\n\nViele sagen von mir: Er hat keine Hilfe bei Gott. Sela.\n\nAber du, Herr, bist der Schild für mich, du bist meine Ehre und hebst mein Haupt empor.\n\nIch rufe mit meiner Stimme zum Herrn, so erhört er mich von seinem heiligen Berge. Sela.\n\nIch liege und schlafe und erwache; denn der Herr hält mich.\n\nIch fürchte mich nicht vor vielen Tausenden, die sich ringsum wider mich legen.\n\nAuf, Herr, und hilf mir, mein Gott!\n\nDenn du schlägst alle meine Feinde auf die Backe und zerschmetterst der Frevler Zähne.\n\nBei dem Herrn findet man Hilfe. Dein Segen komme über dein Volk! Sela."
+    },
+    {
+      "id": "psalm_4",
+      "type": "psalm",
+      "number": 4,
+      "title": "EIN ABENDGEBET",
+      "text": "Erhöre mich, wenn ich rufe, Gott meiner Gerechtigkeit, der du mich tröstest in Angst; sei mir gnädig und erhöre mein Gebet!\n\nIhr Herren, wie lange soll meine Ehre geschändet werden? Wie habt ihr das Eitle so lieb und die Lüge so gern! Sela.\n\nErkennet doch, dass der Herr seine Heiligen wunderbar führt; der Herr hört, wenn ich ihn anrufe.\n\nZürnet ihr, so sündiget nicht; redet in eurem Herzen auf eurem Lager und seid stille. Sela.\n\nOpfert, was recht ist, und hoffet auf den Herrn.\n\nViele sagen: »Wer wird uns Gutes sehen lassen?« Herr, lass leuchten über uns das Licht deines Antlitzes!\n\nDu erfreust mein Herz mehr als zur Zeit, da es Korn und Wein gibt in Fülle.\n\nIch liege und schlafe ganz mit Frieden; denn allein du, Herr, hilfst mir, dass ich sicher wohne."
+    },
+    {
+      "id": "psalm_5",
+      "type": "psalm",
+      "number": 5,
+      "title": "GEBET UM LEITUNG...",
+      "text": "Herr, höre meine Worte, merke auf mein Seufzen!\n\nVernimm mein Schreien, mein König und mein Gott; denn ich will zu dir beten.\n\nHerr, frühe wollest du meine Stimme hören, frühe will ich mich zu dir wenden und aufmerken.\n\nDenn du bist nicht ein Gott, dem Frevel gefällt; wer böse ist, bleibt nicht vor dir.\n\nDie Ruhmredigen bestehen nicht vor deinen Augen; du bist feind allen Übeltätern.\n\nDu vernichtest die Lügner; dem Herrn sind ein Gräuel die Blutgierigen und Falschen.\n\nIch aber darf in dein Haus gehen durch deine große Güte und anbeten vor deinem heiligen Tempel in deiner Furcht.\n\nHerr, leite mich in deiner Gerechtigkeit um meiner Feinde willen; ebne vor mir deinen Weg!\n\nDenn in ihrem Munde ist nichts Verlässliches; ihr Inneres ist Bosheit. Ihr Rachen ist ein offenes Grab; mit ihren Zungen heucheln sie.\n\nSprich sie schuldig, Gott, dass sie zu Fall kommen durch ihr Vorhaben. Stoße sie aus um ihrer vielen Übertretungen willen; denn sie sind widerspenstig gegen dich.\n\nLass sich freuen alle, die auf dich trauen; ewiglich lass sie rühmen, denn du beschirmest sie. Fröhlich lass sein in dir, die deinen Namen lieben!"
+    },
+    {
+      "id": "psalm_6",
+      "type": "psalm",
+      "number": 6,
+      "title": "BUSSGEBET IN ANFECHTUNG",
+      "text": "Ach, Herr, strafe mich nicht in deinem Zorn und züchtige mich nicht in deinem Grimm!\n\nHerr, sei mir gnädig, denn ich bin schwach; heile mich, Herr, denn meine Gebeine sind erschrocken\n\nund meine Seele ist sehr erschrocken. Ach du, Herr, wie lange!\n\nWende dich, Herr, und errette meine Seele, hilf mir um deiner Güte willen!\n\nDenn im Tode gedenkt man deiner nicht; wer wird dir bei den Toten danken?\n\nIch bin so müde vom Seufzen;\n\nich schwemme mein Bett die ganze Nacht und netze mit meinen Tränen mein Lager.\n\nMein Auge ist trüb geworden vor Gram und matt, weil meiner Bedränger so viele sind.\n\nWeichet von mir, alle Übeltäter; denn der Herr hört mein Weinen.\n\nDer Herr hört mein Flehen; mein Gebet nimmt der Herr an.\n\nEs müssen alle meine Feinde zuschanden werden und sehr erschrecken; sie müssen weichen und zuschanden werden plötzlich."
+    },
+    {
+      "id": "psalm_7",
+      "type": "psalm",
+      "number": 7,
+      "title": "GEBET EINES UNSCHULDIG...",
+      "text": "Auf dich, Herr, mein Gott, traue ich! Hilf mir von allen meinen Verfolgern und errette mich,\n\ndass sie nicht wie Löwen mich packen und zerreißen, weil kein Retter da ist.\n\nHerr, mein Gott, hab ich solches getan und ist Unrecht an meinen Händen,\n\nhab ich Böses vergolten denen, die friedlich mit mir lebten, oder geschädigt, die mir ohne Ursache feind waren,\n\nso verfolge mich der Feind und ergreife mich\n\nund trete mein Leben zu Boden und lege meine Ehre in den Staub. Sela.\n\nSteh auf, Herr, in deinem Zorn, erhebe dich wider den Grimm meiner Feinde! Wache auf, mir zu helfen, der du Gericht verordnet hast,\n\nso werden die Völker sich um dich sammeln; und über ihnen kehre zurück in die Höhe!\n\nDer Herr wird richten die Völker. Schaffe mir Recht, Herr, nach meiner Gerechtigkeit und Unschuld!\n\nLass enden der Gottlosen Bosheit, den Gerechten aber lass bestehen; denn du, gerechter Gott, prüfest Herzen und Nieren.\n\nMein Schild ist bei Gott, er, der den frommen Herzen hilft.\n\nGott ist ein gerechter Richter und ein Gott, der täglich strafen kann.\n\nKehrt einer nicht um und wetzt sein Schwert und spannt seinen Bogen und zielt,\n\nso hat er sich selber tödliche Waffen gerüstet und feurige Pfeile bereitet.\n\nSiehe, er hat Böses im Sinn, mit Unheil ist er schwanger und wird Lüge gebären.\n\nEr hat eine Grube gegraben und ausgehöhlt – und ist in die Grube gefallen, die er gemacht hat.\n\nSein Unheil wird auf seinen Kopf kommen und sein Frevel auf seinen Scheitel fallen.\n\nIch danke dem Herrn um seiner Gerechtigkeit willen und will loben den Namen des Herrn, des Allerhöchsten."
+    },
+    {
+      "id": "psalm_8",
+      "type": "psalm",
+      "number": 8,
+      "title": "DIE HERRLICHKEIT...",
+      "text": "Herr, unser Herrscher, wie herrlich ist dein Name in allen Landen, der du zeigst deine Hoheit am Himmel!\n\nAus dem Munde der jungen Kinder und Säuglinge\n\nhast du eine Macht zugerichtet um deiner Feinde willen, dass du vertilgest den Feind und den Rachgierigen.\n\nWenn ich sehe die Himmel, deiner Finger Werk, den Mond und die Sterne, die du bereitet hast:\n\nwas ist der Mensch, dass du seiner gedenkst, und des Menschen Kind, dass du dich seiner annimmst?\n\nDu hast ihn wenig niedriger gemacht als Gott, mit Ehre und Herrlichkeit hast du ihn gekrönt.\n\nDu hast ihn zum Herrn gemacht über deiner Hände Werk, alles hast du unter seine Füße getan:\n\nSchafe und Rinder allzumal, dazu auch die wilden Tiere,\n\ndie Vögel unter dem Himmel und die Fische im Meer und alles, was die Meere durchzieht.\n\nHerr, unser Herrscher, wie herrlich ist dein Name in allen Landen!"
+    },
+    {
+      "id": "psalm_9",
+      "type": "psalm",
+      "number": 9,
+      "title": "DANKLIED FÜR RETTUNG...",
+      "text": "Ich danke dem Herrn von ganzem Herzen und erzähle alle deine Wunder.\n\nIch freue mich und bin fröhlich in dir und lobe deinen Namen, du Allerhöchster, dass meine Feinde zurückweichen mussten; sie sind gestürzt und umgekommen vor dir.\n\nDenn du führst mein Recht und meine Sache, du sitzest auf dem Thron, ein rechter Richter.\n\nDu schiltst die Völker und vernichtest die Frevler; ihren Namen vertilgst du auf immer und ewig.\n\nDer Feind ist vernichtet, zertrümmert für immer, die Städte hast du zerstört; jedes Gedenken an sie ist vergangen.\n\nDer Herr aber thront ewiglich; er hat seinen Thron bereitet zum Gericht, er wird den Erdkreis richten mit Gerechtigkeit und die Völker regieren, wie es recht ist.\n\nDer Herr ist des Armen Schutz, ein Schutz in Zeiten der Not.\n\nDarum hoffen auf dich, die deinen Namen kennen; denn du verlässest nicht, die dich, Herr, suchen."
+    },
+    {
+      "id": "psalm_10",
+      "type": "psalm",
+      "number": 10,
+      "title": "KLAGE UND ZUVERSICHT...",
+      "text": "Herr, warum stehst du so ferne, verbirgst dich zur Zeit der Not?\n\nWeil der Frevler Übermut treibt, müssen die Elenden leiden; sie werden gefangen in den Ränken, die er ersann.\n\nDenn der Frevler rühmt sich seines Mutwillens, und der Habgierige sagt dem Herrn ab und lästert ihn.\n\nDer Frevler meint in seinem Stolz, Gott frage nicht danach. »Es ist kein Gott«, sind alle seine Gedanken.\n\nEr fährt fort in seinem Tun immerdar.\n\nDeine Gerichte sind ferne von ihm, er handelt gewaltsam an allen seinen Feinden.\n\nEr spricht in seinem Herzen: »Ich werde nimmermehr wanken, es wird für und für keine Not haben.«\n\nSein Mund ist voll Fluchens, voll Lug und Trug; seine Zunge richtet Mühsal und Unheil an.\n\nEr sitzt und lauert in den Höfen,\n\ner mordet die Unschuldigen heimlich, seine Augen spähen nach den Armen.\n\nEr lauert im Verborgenen wie ein Löwe im Dickicht,\n\ner lauert, dass er den Elenden fange; er fängt ihn und zieht ihn in sein Netz.\n\nEr duckt sich, kauert nieder, und durch seine Gewalt fallen die Schwachen.\n\nEr spricht in seinem Herzen: »Gott hat's vergessen, er hat sein Antlitz verborgen, er wird's nimmermehr sehen.«\n\nSteh auf, Herr! Gott, erhebe deine Hand! Vergiss die Elenden nicht!\n\nWarum lästert der Frevler und spricht in seinem Herzen: »Du fragst doch nicht danach«?\n\nDu siehst es ja,\n\ndenn du schaust das Elend und den Jammer; es steht in deinen Händen. Die Armen befehlen es dir; du bist der Waisen Helfer.\n\nZerbrich den Arm des Frevlers und Bösen\n\nund suche seinen Frevel heim, dass man nichts mehr davon finde.\n\nDer Herr ist König immer und ewiglich; die Heiden sind verschwunden aus seinem Lande.\n\nDas Verlangen der Elenden hörst du, Herr; du machst ihr Herz gewiss, dein Ohr merkt darauf,\n\ndass du Recht schaffest den Waisen und Armen, dass der Mensch nicht mehr trotze auf Erden."
+    },
+    {
+      "id": "psalm_11",
+      "type": "psalm",
+      "number": 11,
+      "title": "VERTRAUEN AUF GOTTES...",
+      "text": "Ich traue auf den Herrn. Wie sagt ihr denn zu mir: »Flieh wie ein Vogel auf die Berge!\n\nDenn siehe, die Frevler spannen den Bogen\n\nund legen ihre Pfeile auf die Sehne, damit heimlich zu schießen auf die Frommen.\n\nJa, sie reißen die Grundfesten um; was kann da der Gerechte ausrichten?«\n\nDer Herr ist in seinem heiligen Tempel, des Herrn Thron ist im Himmel. Seine Augen sehen herab, seine Blicke prüfen die Menschenkinder.\n\nDer Herr prüft den Gerechten, aber den Frevler hasst er und den, der Gewalttat liebt.\n\nEr wird regnen lassen über die Frevler Feuer und Schwefel und Glutwind ihnen zum Lohne geben.\n\nDenn der Herr ist gerecht und hat Gerechtigkeit lieb. Die Frommen werden schauen sein Angesicht."
+    },
+    {
+      "id": "psalm_12",
+      "type": "psalm",
+      "number": 12,
+      "title": "KLAGE ÜBER DIE MACHT...",
+      "text": "Hilf, Herr! Die Heiligen haben abgenommen, und treu sind wenige unter den Menschenkindern.\n\nEiner redet mit dem andern Lug und Trug, sie heucheln und reden aus zwiespältigem Herzen.\n\nDer Herr wolle ausrotten alle Heuchelei und die Zunge, die hoffärtig redet,\n\ndie da sagen: »Durch unsere Zunge sind wir mächtig, uns gebührt zu reden! Wer ist unser Herr?«\n\n»Weil die Elenden Gewalt leiden und die Armen seufzen, will ich jetzt aufstehen«, spricht der Herr, »ich will Hilfe schaffen dem, der sich danach sehnt.«\n\nDie Worte des Herrn sind lauter wie Silber, im Tiegel geschmolzen, geläutert siebenmal.\n\nDu, Herr, wollest sie bewahren und uns behüten vor diesem Geschlecht ewiglich!\n\nDenn Frevler gehen allenthalben einher, wo Gemeinheit herrscht unter den Menschenkindern."
+    },
+    {
+      "id": "psalm_13",
+      "type": "psalm",
+      "number": 13,
+      "title": "HILFERUF EINES...",
+      "text": "Herr, wie lange willst du mich so ganz vergessen? Wie lange verbirgst du dein Antlitz vor mir?\n\nWie lange soll ich sorgen in meiner Seele\n\nund mich ängsten in meinem Herzen täglich? Wie lange soll sich mein Feind über mich erheben?\n\nSchaue doch und erhöre mich, Herr, mein Gott! Erleuchte meine Augen, dass ich nicht im Tode entschlafe,\n\ndass nicht mein Feind sich rühme, er sei meiner mächtig geworden, und meine Widersacher sich freuen, dass ich wanke.\n\nIch traue aber darauf, dass du so gnädig bist;\n\nmein Herz freut sich, dass du so gerne hilfst. Ich will dem Herrn singen, dass er so wohl an mir tut."
+    },
+    {
+      "id": "psalm_14",
+      "type": "psalm",
+      "number": 14,
+      "title": "DIE TORHEIT DER...",
+      "text": "Die Toren sprechen in ihrem Herzen: »Es ist kein Gott.« Sie taugen nichts; ihr Treiben ist ein Gräuel; da ist keiner, der Gutes tut.\n\nDer Herr schaut vom Himmel auf die Menschenkinder, dass er sehe, ob jemand klug sei und nach Gott frage.\n\nAber sie sind alle abgewichen und allesamt verdorben; da ist keiner, der Gutes tut, auch nicht einer.\n\nWill denn das keiner der Übeltäter begreifen,\n\ndie mein Volk fressen, dass sie sich nähren, aber den Herrn rufen sie nicht an?\n\nDa erschrecken sie sehr; denn Gott ist bei dem Geschlecht der Gerechten.\n\nIhr lasst den Rat des Armen zuschanden werden; aber der Herr ist seine Zuversicht.\n\nAch dass die Hilfe aus Zion über Israel käme!\n\nWenn der Herr das Geschick seines Volkes wendet, freue sich Jakob und sei Israel fröhlich!"
+    },
+    {
+      "id": "psalm_15",
+      "type": "psalm",
+      "number": 15,
+      "title": "WEN NIMMT GOTT AN?",
+      "text": "Herr, wer darf weilen in deinem Zelt? Wer darf wohnen auf deinem heiligen Berge?\n\nWer untadelig lebt und recht tut und redet die Wahrheit von Herzen;\n\nwer mit seiner Zunge nicht verleumdet,\n\nwer seinem Nächsten nichts Arges tut und seinen Nachbarn nicht schmäht;\n\nwer die Verworfenen für nichts achtet,\n\naber ehrt die Gottesfürchtigen; wer seinen Eid hält, auch wenn es ihm schadet;\n\nwer sein Geld nicht auf Zinsen gibt\n\nund nimmt nicht Geschenke wider den Unschuldigen. Wer das tut, wird nimmermehr wanken."
+    },
+    {
+      "id": "psalm_16",
+      "type": "psalm",
+      "number": 16,
+      "title": "DAS SCHÖNE ERBTEIL",
+      "text": "Bewahre mich, Gott; denn ich traue auf dich.\n\nIch habe gesagt zu dem Herrn: Du bist ja der Herr! Ich weiß von keinem Gut außer dir.\n\nAn den Heiligen, die auf Erden sind, an den Herrlichen hab ich all mein Gefallen.\n\nAber jene, die einem andern nachlaufen, werden viel Herzeleid haben. Ich will das Blut ihrer Trankopfer nicht opfern noch ihren Namen in meinem Munde führen.\n\nDer Herr ist mein Gut und mein Teil; du hältst mein Los in deinen Händen!\n\nDas Los ist mir gefallen auf liebliches Land; mir ist ein schönes Erbteil geworden.\n\nIch lobe den Herrn, der mich beraten hat; auch mahnt mich mein Herz des Nachts.\n\nIch habe den Herrn allezeit vor Augen; er steht mir zur Rechten, so wanke ich nicht.\n\nDarum freut sich mein Herz, und meine Seele ist fröhlich; auch mein Leib wird sicher wohnen.\n\nDenn du wirst meine Seele nicht dem Tode lassen und nicht zugeben, dass dein Heiliger die Grube sehe.\n\nDu tust mir kund den Weg zum Leben: Vor dir ist Freude die Fülle und Wonne zu deiner Rechten ewiglich."
+    },
+    {
+      "id": "psalm_17",
+      "type": "psalm",
+      "number": 17,
+      "title": "UNTER DEM SCHATTEN...",
+      "text": "Herr, höre die gerechte Sache, merke auf mein Schreien, vernimm mein Gebet von Lippen ohne Falsch.\n\nSprich du in meiner Sache; deine Augen sehen, was recht ist.\n\nDu prüfst mein Herz und suchst mich heim bei Nacht; du läuterst mich und findest nichts. Ich habe mir vorgenommen, dass mein Mund sich nicht vergehe.\n\nIm Treiben der Menschen bewahre ich mich\n\ndurch das Wort deiner Lippen vor Wegen der Gewalt.\n\nErhalte meinen Gang auf deinen Pfaden, dass meine Tritte nicht gleiten.\n\nIch rufe zu dir, denn du, Gott, wirst mich erhören; neige deine Ohren zu mir, höre meine Rede!\n\nBeweise deine wunderbare Güte, du Heiland derer, die Zuflucht suchen vor denen, die sich gegen deine rechte Hand erheben.\n\nBehüte mich wie einen Augapfel im Auge, beschirme mich unter dem Schatten deiner Flügel\n\nvor den Gottlosen, die mir Gewalt antun, vor meinen Feinden, die mich ringsum bedrängen."
+    },
+    {
+      "id": "psalm_19",
+      "type": "psalm",
+      "number": 19,
+      "title": "GOTTES HERRLICHKEIT...",
+      "text": "Die Himmel erzählen die Ehre Gottes, und die Feste verkündigt seiner Hände Werk.\n\nEin Tag sagt's dem andern, und eine Nacht tut's kund der andern,\n\nohne Sprache und ohne Worte; unhörbar ist ihre Stimme.\n\nIhr Schall geht aus in alle Lande und ihr Reden bis an die Enden der Welt. Er hat der Sonne ein Zelt am Himmel gemacht;\n\nsie geht heraus wie ein Bräutigam aus seiner Kammer und freut sich wie ein Held, zu laufen die Bahn.\n\nSie geht auf an einem Ende des Himmels\n\nund läuft um bis wieder an sein Ende, und nichts bleibt vor ihrer Glut verborgen.\n\nDas Gesetz des Herrn ist vollkommen und erquickt die Seele. Das Zeugnis des Herrn ist gewiss und macht die Unverständigen weise.\n\nDie Befehle des Herrn sind richtig und erfreuen das Herz. Die Gebote des Herrn sind lauter und erleuchten die Augen.\n\nDie Furcht des Herrn ist rein und bleibt ewiglich. Die Rechte des Herrn sind wahrhaftig, allesamt gerecht.\n\nSie sind köstlicher als Gold und viel feines Gold, sie sind süßer als Honig und Honigseim.\n\nAuch lässt dein Knecht sich durch sie warnen; und wer sie hält, der hat großen Lohn.\n\nWer kann merken, wie oft er fehlet? Verzeihe mir die verborgenen Sünden!\n\nBewahre auch deinen Knecht vor den Stolzen, dass sie nicht über mich herrschen; so werde ich ohne Tadel sein und unschuldig bleiben von großer Missetat."
+    },
+    {
+      "id": "psalm_20",
+      "type": "psalm",
+      "number": 20,
+      "title": "GEBET DES VOLKES...",
+      "text": "Der Herr erhöre dich in der Not, der Name des Gottes Jakobs schütze dich!\n\nEr sende dir Hilfe vom Heiligtum und stärke dich aus Zion!\n\nEr gedenke all deiner Speisopfer, und dein Brandopfer sei ihm angenehm! Sela.\n\nEr gebe dir, was dein Herz begehrt, und erfülle alles, was du dir vornimmst!\n\nDann wollen wir jubeln, weil er dir hilft;\n\nim Namen unsres Gottes erheben wir das Banner. Der Herr gewähre dir alle deine Bitten!\n\nNun weiß ich, dass der Herr seinem Gesalbten hilft\n\nund ihn erhört von seinem heiligen Himmel, seine rechte Hand hilft mit Macht.\n\nJene verlassen sich auf Wagen und Rosse; wir aber denken an den Namen des Herrn, unsres Gottes.\n\nSie sind niedergestürzt und gefallen, wir aber stehen aufgerichtet.\n\nHilf, Herr! Der König erhöre uns, wenn wir rufen."
+    },
+    {
+      "id": "psalm_21",
+      "type": "psalm",
+      "number": 21,
+      "title": "GOTTES HILFE FÜR...",
+      "text": "Herr, der König freut sich in deiner Kraft, und wie sehr fröhlich ist er über deine Hilfe!\n\nDu erfüllst ihm seines Herzens Wunsch und verweigerst nicht, was sein Mund bittet. Sela.\n\nDenn du überschüttest ihn mit gutem Segen, du setzest eine goldene Krone auf sein Haupt.\n\nEr bittet dich um Leben; du gibst es ihm, langes Leben immer und ewiglich.\n\nEr hat große Herrlichkeit durch deine Hilfe; Pracht und Hoheit legst du auf ihn.\n\nDenn du setzest ihn zum Segen ewiglich, du erfreust ihn mit Freude vor deinem Antlitz.\n\nDenn der König hofft auf den Herrn und wird durch die Güte des Höchsten nicht wanken.\n\nDeine Hand wird finden alle deine Feinde, deine Rechte wird finden, die dich hassen.\n\nDu lässt sie glühen wie einen Feuerofen, wenn du erscheinest. Der Herr wird sie verschlingen in seinem Zorn; Feuer wird sie fressen.\n\nIhre Nachkommen wirst du tilgen vom Erdboden und ihre Kinder aus der Zahl der Menschen.\n\nDenn sie gedachten, dir Übles zu tun, und planten Ränke, die sie nicht ausführen konnten.\n\nDenn du wirst machen, dass sie den Rücken kehren; mit deinem Bogen wirst du auf ihr Antlitz zielen.\n\nHerr, erhebe dich in deiner Kraft, so wollen wir singen und loben deine Macht."
+    },
+    {
+      "id": "psalm_23",
+      "type": "psalm",
+      "number": 23,
+      "title": "DER GUTE HIRTE",
+      "text": "Der Herr ist mein Hirte,\nnichts wird mir fehlen.\n\nEr lässt mich lagern auf grünen Auen\nund führt mich zum Ruheplatz am Wasser.\n\nEr stillt mein Verlangen;\ner leitet mich auf rechten Pfaden, treu seinem Namen.\n\nMuss ich auch wandern in finsterer Schlucht,\nich fürchte kein Unheil;\n\ndenn du bist bei mir,\ndein Stock und dein Stab geben mir Zuversicht.\n\nDu deckst mir den Tisch\nvor den Augen meiner Feinde.\n\nDu salbst mein Haupt mit Öl,\ndu füllst mir reichlich den Becher.\n\nLauter Güte und Huld werden mir folgen mein Leben lang\nund im Haus des Herrn darf ich wohnen für lange Zeit."
+    },
+    {
+      "id": "psalm_24",
+      "type": "psalm",
+      "number": 24,
+      "title": "EINZUG IN DAS...",
+      "text": "Die Erde ist des Herrn und was darinnen ist, der Erdkreis und die darauf wohnen.\n\nDenn er hat ihn über den Meeren gegründet und über den Wassern bereitet.\n\nWer darf auf des Herrn Berg gehen, und wer darf stehen an seiner heiligen Stätte?\n\nWer unschuldige Hände hat und reinen Herzens ist, wer nicht bedacht ist auf Lüge und nicht schwört zum Trug:\n\nder wird den Segen vom Herrn empfangen und Gerechtigkeit von dem Gott seines Heils.\n\nDas ist das Geschlecht, das nach ihm fragt, das da sucht dein Antlitz, Gott Jakobs. Sela.\n\nMachet die Tore weit und die Türen in der Welt hoch, dass der König der Ehre einziehe!\n\nWer ist der König der Ehre? Es ist der Herr, stark und mächtig, der Herr, mächtig im Streit.\n\nMachet die Tore weit und die Türen in der Welt hoch, dass der König der Ehre einziehe!\n\nWer ist der König der Ehre? Es ist der Herr Zebaoth; er ist der König der Ehre. Sela."
+    },
+    {
+      "id": "psalm_25",
+      "type": "psalm",
+      "number": 25,
+      "title": "GEBET UM GOTTES VERGEBUNG",
+      "text": "Nach dir, Herr, verlangt mich.\n\nMein Gott, ich hoffe auf dich; lass mich nicht zuschanden werden, dass meine Feinde nicht frohlocken über mich.\n\nDenn keiner wird zuschanden, der auf dich harret; aber zuschanden werden die leichtfertigen Verächter.\n\nHerr, zeige mir deine Wege und lehre mich deine Steige!\n\nLeite mich in deiner Wahrheit und lehre mich! Denn du bist der Gott, der mir hilft; täglich harre ich auf dich.\n\nGedenke, Herr, an deine Barmherzigkeit und an deine Güte, die von Ewigkeit her gewesen sind.\n\nGedenke nicht der Sünden meiner Jugend und meiner Übertretungen, gedenke aber meiner nach deiner Barmherzigkeit, Herr, um deiner Güte willen!"
+    },
+    {
+      "id": "psalm_26",
+      "type": "psalm",
+      "number": 26,
+      "title": "BITTE EINES...",
+      "text": "Herr, schaffe mir Recht, denn ich bin unschuldig! Ich hoffe auf den Herrn, darum werde ich nicht fallen.\n\nPrüfe mich, Herr, und erprobe mich, läutere meine Nieren und mein Herz!\n\nDenn deine Güte ist mir vor Augen, und ich wandle in deiner Wahrheit.\n\nIch sitze nicht bei falschen Menschen und habe nicht Gemeinschaft mit den Heuchlern.\n\nIch hasse die Versammlung der Boshaften und sitze nicht bei den Gottlosen.\n\nIch wasche meine Hände in Unschuld und umschreite, Herr, deinen Altar,\n\ndir zu danken mit lauter Stimme und zu verkündigen alle deine Wunder.\n\nHerr, ich habe lieb die Stätte deines Hauses und den Ort, da deine Ehre wohnt.\n\nRaffe meine Seele nicht hin mit den Sündern noch mein Leben mit den Blutdürstigen,\n\nan deren Händen Schandtat klebt und die gern Geschenke nehmen.\n\nIch aber gehe meinen Weg in Unschuld. Erlöse mich und sei mir gnädig!\n\nMein Fuß steht fest auf rechtem Grund. Ich will den Herrn loben in den Versammlungen."
+    },
+    {
+      "id": "psalm_27",
+      "type": "psalm",
+      "number": 27,
+      "title": "GEMEINSCHAFT MIT GOTT",
+      "text": "Der Herr ist mein Licht und mein Heil; vor wem sollte ich mich fürchten? Der Herr ist meines Lebens Kraft; vor wem sollte mir grauen?\n\nWenn die Übeltäter an mich wollen, mich zu verschlingen, meine Widersacher und Feinde, müssen sie selber straucheln und fallen.\n\nWenn sich auch ein Heer wider mich lagert, so fürchtet sich dennoch mein Herz nicht; wenn sich Krieg wider mich erhebt, so verlasse ich mich auf ihn.\n\nEines bitte ich vom Herrn, das hätte ich gerne: dass ich im Hause des Herrn bleiben könne mein Leben lang, zu schauen die schönen Gottesdienste des Herrn und seinen Tempel zu betrachten.\n\nDenn er deckt mich in seiner Hütte zur bösen Zeit,\n\ner birgt mich im Schutz seines Zeltes und erhöht mich auf einen Felsen.\n\nUnd nun erhebt sich mein Haupt über meine Feinde, die um mich sind; so will ich opfern in seinem Zelt mit Jubel, ich will singen und Lob sagen dem Herrn."
+    },
+    {
+      "id": "psalm_28",
+      "type": "psalm",
+      "number": 28,
+      "title": "BITTE UM VERSCHONUNG...",
+      "text": "Wenn ich rufe zu dir, Herr, mein Fels, so schweige mir nicht, dass ich nicht, wenn du schweigst, gleich werde denen, die in die Grube fahren.\n\nHöre die Stimme meines Flehens, wenn ich zu dir schreie, wenn ich meine Hände aufhebe zu deinem heiligen Tempel.\n\nRaffe mich nicht hin mit den Gottlosen und Übeltätern, die freundlich reden mit ihrem Nächsten und haben Böses im Herzen.\n\nGib ihnen nach ihrem Tun und nach ihren bösen Taten; gib ihnen nach den Werken ihrer Hände; vergilt ihnen, wie sie es verdienen.\n\nDenn sie wollen nicht achten auf das Tun des Herrn noch auf die Werke seiner Hände; darum wird er sie niederreißen und nicht wieder aufbauen.\n\nGelobt sei der Herr; denn er hat erhört die Stimme meines Flehens.\n\nDer Herr ist meine Stärke und mein Schild; auf ihn traut mein Herz und mir ist geholfen. Nun ist mein Herz fröhlich, und ich will ihm danken mit meinem Lied.\n\nDer Herr ist seines Volkes Stärke, Hilfe und Stärke für seinen Gesalbten.\n\nHilf deinem Volk und segne dein Erbe und weide und trage sie ewiglich!"
+    },
+    {
+      "id": "psalm_29",
+      "type": "psalm",
+      "number": 29,
+      "title": "LOBPREIS DER...",
+      "text": "Bringet dar dem Herrn, ihr Himmlischen, bringet dar dem Herrn Ehre und Stärke!\n\nBringet dar dem Herrn die Ehre seines Namens, betet an den Herrn in heiligem Schmuck!\n\nDie Stimme des Herrn erschallt über den Wassern, der Gott der Ehre donnert, der Herr, über großen Wassern.\n\nDie Stimme des Herrn ergeht mit Macht, die Stimme des Herrn ergeht herrlich.\n\nDie Stimme des Herrn zerbricht Zedern, der Herr zerbricht die Zedern des Libanon.\n\nEr lässt hüpfen wie ein Kalb den Libanon, den Sirjon wie einen jungen Wildstier.\n\nDie Stimme des Herrn sprüht Feuerflammen;\n\ndie Stimme des Herrn lässt die Wüste erbeben; der Herr lässt erbeben die Wüste Kadesch.\n\nDie Stimme des Herrn lässt Hirschkühe kreißen\n\nund reißt Wälder kahl. In seinem Tempel ruft alles: »Ehre!«\n\nDer Herr thront über der Flut; der Herr bleibt ein König in Ewigkeit.\n\nDer Herr wird seinem Volk Kraft geben; der Herr wird sein Volk segnen mit Frieden."
+    },
+    {
+      "id": "psalm_30",
+      "type": "psalm",
+      "number": 30,
+      "title": "DANK FÜR RETTUNG...",
+      "text": "Ich preise dich, Herr; denn du hast mich aus der Tiefe gezogen und lässest meine Feinde sich nicht über mich freuen.\n\nHerr, mein Gott, da ich schrie zu dir, machtest du mich gesund.\n\nHerr, du hast meine Seele aus dem Reich des Todes geführt; du hast mich aufleben lassen unter denen, die in die Grube fuhren.\n\nLobsinget dem Herrn, ihr seine Heiligen, und preiset seinen heiligen Namen!\n\nDenn sein Zorn währet einen Augenblick und lebenslang seine Gnade. Den Abend lang währet das Weinen, aber des Morgens ist Freude.\n\nIch aber sprach, als es mir gut ging: Ich werde nimmermehr wanken.\n\nDenn, Herr, durch dein Wohlgefallen\n\nhattest du mich auf einen starken Fels gestellt. Aber als du dein Antlitz verbargest, erschrak ich.\n\nZu dir, Herr, rief ich und flehte zu meinem Gott.\n\nWas nützt dir mein Blut, wenn ich zur Grube fahre? Wird dir auch der Staub danken und deine Treue verkündigen?\n\nHerr, höre und sei mir gnädig! Herr, sei mein Helfer!\n\nDu hast mir meine Klage verwandelt in einen Reigen, du hast mir den Sack der Trauer ausgezogen und mich mit Freude gegürtet,\n\ndass ich dir lobsinge und nicht stille werde. Herr, mein Gott, ich will dir danken in Ewigkeit."
+    },
+    {
+      "id": "psalm_32",
+      "type": "psalm",
+      "number": 32,
+      "title": "DIE FREUDE DER BUSSE",
+      "text": "Wohl dem, dem die Übertretungen vergeben sind, dem die Sünde bedeckt ist!\n\nWohl dem Menschen, dem der Herr die Schuld nicht zurechnet, in dessen Geist kein Falsch ist!\n\nDenn da ich es wollte verschweigen, verschmachteten meine Gebeine durch mein tägliches Klagen.\n\nDenn deine Hand lag Tag und Nacht schwer auf mir, dass mein Saft vertrocknete, wie es im Sommer dürre wird. Sela.\n\nDarum bekannte ich dir meine Sünde, und meine Schuld verhehlte ich nicht. Ich sprach: Ich will dem Herrn meine Übertretungen bekennen. Da vergabst du mir die Schuld meiner Sünde. Sela.\n\nDeshalb werden alle Heiligen zu dir beten zur Zeit der Angst; darum, wenn große Wasserfluten kommen, werden sie nicht an sie gelangen.\n\nDu bist mein Schirm, du wirst mich vor Angst behüten, dass ich errettet gar fröhlich rühmen kann. Sela.\n\nIch will dich unterweisen und dir den Weg zeigen,\n\nden du gehen sollst; ich will dich mit meinen Augen leiten.\n\nSeid nicht wie Rosse und Maultiere, die ohne Verstand sind, denen man Zaum und Gebiss anlegen muss; sie werden sonst nicht zu dir kommen.\n\nDer Gottlose hat viel Plage; wer aber auf den Herrn hofft, den wird die Güte umfangen.\n\nFreuet euch des Herrn und seid fröhlich, ihr Gerechten, und jauchzet, alle ihr Frommen."
+    },
+    {
+      "id": "psalm_36",
+      "type": "psalm",
+      "number": 36,
+      "title": "DIE QUELLE DES LEBENS",
+      "text": "Es sinnt der Sünder auf Frevel\n\nim Grund seines Herzens, er kennt kein Erschrecken vor Gott.\n\nEr schmeichelt Gott vor dessen Augen und findet doch seine Strafe für seinen Hass.\n\nSeine Worte sind falsch und erlogen, verständig und gut handelt er nicht mehr.\n\nEr trachtet auf seinem Lager nach Schaden und steht fest auf dem bösen Weg und scheut kein Arges.\n\nHerr, deine Güte reicht, so weit der Himmel ist, und deine Wahrheit, so weit die Wolken gehen.\n\nDeine Gerechtigkeit steht wie die Berge Gottes\n\nund dein Recht wie die große Tiefe. Herr, du hilfst Menschen und Tieren.\n\nWie köstlich ist deine Güte, Gott, dass Menschenkinder unter dem Schatten deiner Flügel Zuflucht haben!\n\nSie werden satt von den reichen Gütern deines Hauses, und du tränkst sie mit Wonne wie mit einem Strom.\n\nDenn bei dir ist die Quelle des Lebens, und in deinem Lichte sehen wir das Licht.\n\nBreite deine Güte über die, die dich kennen, und deine Gerechtigkeit über die Frommen.\n\nLass mich nicht kommen unter den Fuß der Stolzen, und die Hand der Frevler vertreibe mich nicht!\n\nDa sind gefallen die Übeltäter, sind gestürzt und können nicht wieder aufstehen."
+    },
+    {
+      "id": "psalm_39",
+      "type": "psalm",
+      "number": 39,
+      "title": "DIE VERGAENGLICHKEIT...",
+      "text": "Ich habe mir vorgenommen: Ich will mich hüten, dass ich nicht sündige mit meiner Zunge; ich will meinem Mund einen Zaum anlegen, solange ich den Frevler vor mir sehen muss.\n\nIch bin verstummt und still und schweige fern der Freude und muss mein Leid in mich fressen.\n\nMein Herz ist entbrannt in meinem Leibe;\nwenn ich seufze, brennt es wie Feuer. So rede ich mit meiner Zunge:\n\n»Herr, lehre doch mich,\ndass es ein Ende mit mir haben muss und mein Leben ein Ziel hat und ich davon muss.\n\nSiehe, meine Tage sind eine Handbreit bei dir, und mein Leben ist wie nichts vor dir. Ach, wie gar nichts sind alle Menschen, die doch so sicher leben! Sela.\n\nSie gehen daher wie ein Schatten\nund machen sich viel vergebliche Unruhe; sie sammeln und wissen nicht, wer es kriegen wird.«\n\nNun, Herr, wes soll ich mich trösten? Ich hoffe auf dich.\n\nErrette mich von aller meiner Sünde und lass mich nicht den Narren zum Spott werden."
+    },
+    {
+      "id": "psalm_40",
+      "type": "psalm",
+      "number": 40,
+      "title": "DANK, KLAGE UND...",
+      "text": "Ich harrte des Herrn, und er neigte sich zu mir und hörte mein Schreien.\n\nEr zog mich aus der grausigen Grube, aus lauter Schmutz und Schlamm, und stellte meine Füße auf einen Fels, dass ich sicher treten kann;\n\ner hat mir ein neues Lied in meinen Mund gegeben, zu loben unsern Gott. Das werden viele sehen und sich fürchten und auf den Herrn hoffen."
+    },
+    {
+      "id": "psalm_41",
+      "type": "psalm",
+      "number": 41,
+      "title": "GEBET IN KRANKHEIT",
+      "text": "Wohl dem, der sich des Schwachen annimmt! Den wird der Herr erretten zur bösen Zeit.\n\nDer Herr wird ihn bewahren und beim Leben erhalten\nund es ihm lassen wohlgehen auf Erden und ihn nicht preisgeben dem Willen seiner Feinde.\n\nDer Herr wird ihn erquicken auf seinem Lager; du hilfst ihm auf von aller seiner Krankheit.\n\nIch sprach: Herr, sei mir gnädig! Heile mich; denn ich habe an dir gesündigt."
+    },
+    {
+      "id": "psalm_42",
+      "type": "psalm",
+      "number": 42,
+      "title": "SEHNSUCHT NACH GOTT",
+      "text": "Wie der Hirsch schreit nach frischem Wasser, so schreit meine Seele, Gott, zu dir.\n\nMeine Seele dürstet nach Gott, nach dem lebendigen Gott. Wann werde ich dahin kommen, dass ich Gottes Angesicht schaue?\n\nMeine Tränen sind meine Speise Tag und Nacht, weil man täglich zu mir sagt: Wo ist nun dein Gott?"
+    },
+    {
+      "id": "psalm_43",
+      "type": "psalm",
+      "number": 43,
+      "title": "GEBET UM RECHT...",
+      "text": "Schaffe mir Recht, Gott,\nund führe meine Sache wider das treulose Volk und errette mich von den falschen und bösen Leuten!\n\nDenn du bist der Gott meiner Stärke: Warum hast du mich verstoßen? Warum muss ich so traurig gehen, wenn mein Feind mich drängt?\n\nSende dein Licht und deine Wahrheit, dass sie mich leiten und bringen zu deinem heiligen Berg und zu deiner Wohnung."
+    },
+    {
+      "id": "psalm_45",
+      "type": "psalm",
+      "number": 45,
+      "title": "LIED ZUR HOCHZEIT...",
+      "text": "Mein Herz dichtet ein feines Lied,\neinem König will ich es singen; meine Zunge ist ein Griffel eines guten Schreibers:\n\nDu bist der Schönste unter den Menschenkindern,\nholdselig sind deine Lippen; darum hat dich Gott gesegnet ewiglich.\n\nGürte dein Schwert an die Seite, du Held,\nund schmücke dich herrlich!"
+    },
+    {
+      "id": "psalm_46",
+      "type": "psalm",
+      "number": 46,
+      "title": "EIN FESTE BURG...",
+      "text": "Gott ist unsre Zuversicht und Stärke, eine Hilfe in den großen Nöten, die uns getroffen haben.\n\nDarum fürchten wir uns nicht, wenngleich die Welt unterginge und die Berge mitten ins Meer sänken,\n\nwenngleich das Meer wütete und wallte und von seinem Ungestüm die Berge einfielen. Sela.\n\nDennoch soll die Stadt Gottes fein lustig bleiben mit ihren Brünnlein, da die heiligen Wohnungen des Höchsten sind."
+    },
+    {
+      "id": "psalm_47",
+      "type": "psalm",
+      "number": 47,
+      "title": "GOTT IST KOENIG...",
+      "text": "Schlagt froh in die Hände, alle Völker, und jauchzet Gott mit fröhlichem Schall!\n\nDenn der Herr, der Allerhöchste, ist zu fürchten, ein großer König über die ganze Erde.\n\nEr zwingt die Völker unter uns und Völkerschaften unter unsere Füße.\n\nEr erwählt uns unser Erbteil, die Herrlichkeit Jakobs, den er liebt. Sela."
+    },
+    {
+      "id": "psalm_48",
+      "type": "psalm",
+      "number": 48,
+      "title": "GOTTES STADT",
+      "text": "Groß ist der Herr und hoch zu rühmen in der Stadt unsres Gottes, auf seinem heiligen Berge.\n\nSchön ragt empor sein Gipfel, daran sich freut die ganze Welt, der Berg Zion fern im Norden, die Stadt des großen Königs.\n\nGott ist in ihren Palästen, er ist bekannt als Schutz.\n\nDenn siehe, Könige waren versammelt und miteinander herangezogen."
+    },
+    {
+      "id": "psalm_49",
+      "type": "psalm",
+      "number": 49,
+      "title": "DES MENSCHEN PRACHT...",
+      "text": "Höret zu, alle Völker; merket auf, alle, die in dieser Zeit leben, einfache Leute und Herren, Reich und Arm, miteinander!\n\nMein Mund soll Weisheit reden, und was mein Herz sagt, soll verständig sein.\n\nIch will einem Spruch mein Ohr neigen und mein Rätsel kundtun beim Klang der Harfe.\n\nWarum sollte ich mich fürchten in bösen Tagen, wenn mich die Missetat meiner Widersacher umgibt, die sich verlassen auf Hab und Gut und pochen auf ihren großen Reichtum?\n\nKann doch keiner einen andern auslösen oder für ihn an Gott ein Sühnegeld geben – denn es kostet zu viel, ihr Leben auszulösen; er muss davon abstehen ewiglich –, dass er immer weiterlebe und die Grube nicht sehe.\n\nDenn man wird sehen: Auch die Weisen sterben, so wie die Toren und Narren umkommen; sie müssen ihr Gut andern lassen.\n\nGräber sind ihre Häuser immerdar, ihre Wohnungen für und für, wenn sie auch ihre Namen ausrufen über Länder.\n\nDer Mensch kann nicht bleiben in seiner Pracht, sondern muss davon wie das Vieh."
+    },
+    {
+      "id": "psalm_51",
+      "type": "psalm",
+      "number": 51,
+      "title": "GOTT, SEI MIR SUENDER...",
+      "text": "Gott, sei mir gnädig nach deiner Güte, und tilge meine Sünden nach deiner großen Barmherzigkeit.\n\nWasche mich rein von meiner Missetat, und reinige mich von meiner Sünde;\n\ndenn ich erkenne meine Missetat, und meine Sünde ist immer vor mir.\n\nAn dir allein habe ich gesündigt und übel vor dir getan, auf dass du recht behaltest in deinen Worten und rein dastehst, wenn du richtest."
+    },
+    {
+      "id": "psalm_52",
+      "type": "psalm",
+      "number": 52,
+      "title": "GERICHT UEBER DEN...",
+      "text": "Was rühmst du dich der Bosheit, du Tyrann, da doch Gottes Güte noch täglich währt?\n\nDeine Zunge trachtet nach Schaden wie ein scharfes Schermesser, du Betrüger!\n\nDu liebst das Böse mehr als das Gute und redest lieber Falsches als Rechtes. Sela.\n\nDu redest gern alles, was zum Verderben dient, mit falscher Zunge."
+    },
+    {
+      "id": "psalm_53",
+      "type": "psalm",
+      "number": 53,
+      "title": "DIE TORHEIT DER...",
+      "text": "Die Toren sprechen in ihrem Herzen: »Es ist kein Gott.« Sie taugen nichts; ihr Treiben ist ein Gräuel; da ist keiner, der Gutes tut.\n\nGott schaut vom Himmel auf die Menschenkinder, dass er sehe, ob jemand klug sei und nach Gott frage.\n\nAber sie sind alle abgefallen und allesamt verdorben; da ist keiner, der Gutes tut, auch nicht einer."
+    },
+    {
+      "id": "psalm_54",
+      "type": "psalm",
+      "number": 54,
+      "title": "HILFERUF EINES...",
+      "text": "Hilf mir, Gott, durch deinen Namen und schaffe mir Recht durch deine Kraft.\n\nGott, erhöre mein Gebet, vernimm die Rede meines Mundes.\n\nDenn Stolze erheben sich gegen mich,\nund Gewalttäter trachten mir nach dem Leben; sie haben Gott nicht vor Augen. Sela."
+    },
+    {
+      "id": "psalm_56",
+      "type": "psalm",
+      "number": 56,
+      "title": "GETROSTES VERTRAUEN...",
+      "text": "Gott, sei mir gnädig, denn Menschen stellen mir nach; täglich bekämpfen und bedrängen sie mich.\n\nMeine Feinde stellen mir täglich nach; denn viele kämpfen gegen mich voll Hochmut.\n\nWenn ich mich fürchte, so hoffe ich auf dich.\n\nIch will Gottes Wort rühmen;\nauf Gott will ich hoffen und mich nicht fürchten. Was können mir Menschen tun?"
+    },
+    {
+      "id": "psalm_57",
+      "type": "psalm",
+      "number": 57,
+      "title": "UNTER DEM SCHATTEN...",
+      "text": "Sei mir gnädig, Gott, sei mir gnädig! Denn auf dich traut meine Seele, und unter dem Schatten deiner Flügel habe ich Zuflucht, bis das Unglück vorübergehe.\n\nIch rufe zu Gott, dem Allerhöchsten, zu Gott, der meine Sache zum guten Ende führt.\n\nEr sende vom Himmel und helfe mir\nvon der Schmähung dessen, der mir nachstellt. Sela. Gott sende seine Güte und Treue."
+    },
+    {
+      "id": "psalm_58",
+      "type": "psalm",
+      "number": 58,
+      "title": "GOTT, DER GERECHTE...",
+      "text": "Sprecht ihr in Wahrheit Recht, ihr Mächtigen? Richtet ihr in Gerechtigkeit die Menschenkinder?\n\nNein, mutwillig tut ihr Unrecht im Lande, und eure Hände treiben Frevel.\n\nDie Frevler sind abtrünnig vom Mutterschoß an, die Lügner gehen irre von Mutterleib an.\n\nSie sind voller Gift wie eine giftige Schlange, wie eine taube Otter, die ihr Ohr verschließt."
+    },
+    {
+      "id": "psalm_59",
+      "type": "psalm",
+      "number": 59,
+      "title": "GEBET MITTEN UNTER...",
+      "text": "Errette mich, mein Gott, von meinen Feinden und schütze mich vor meinen Widersachern.\n\nErrette mich von den Übeltätern und hilf mir von den Blutgierigen!\n\nDenn siehe, Herr, sie lauern mir auf; Starke rotten sich wider mich zusammen ohne meine Schuld und Missetat.\n\nIch habe nichts verschuldet;\nsie aber laufen herzu und machen sich bereit. Erwache, komm herbei und sieh darein!"
+    },
+    {
+      "id": "psalm_60",
+      "type": "psalm",
+      "number": 60,
+      "title": "GEBET DES VERSTOSSENEN...",
+      "text": "Gott, der du uns verstoßen und zerstreut hast und zornig warst, tröste uns wieder;\n\nder du die Erde erschüttert und zerrissen hast, heile ihre Risse; denn sie wankt.\n\nDu ließest deinem Volk Hartes widerfahren, du gabst uns einen Wein zu trinken, dass wir taumelten.\n\nDu hast doch ein Zeichen gegeben denen, die dich fürchten, damit sie fliehen können vor dem Bogen. Sela."
+    },
+    {
+      "id": "psalm_61",
+      "type": "psalm",
+      "number": 61,
+      "title": "RUF NACH GOTT...",
+      "text": "Höre, Gott, mein Schreien und merke auf mein Gebet!\n\nVom Ende der Erde rufe ich zu dir, denn mein Herz ist in Angst; du wollest mich führen auf einen hohen Felsen.\n\nDenn du bist meine Zuversicht, ein starker Turm vor meinen Feinden.\n\nLass mich wohnen in deinem Zelte ewiglich und Zuflucht haben unter deinen Fittichen. Sela."
+    },
+    {
+      "id": "psalm_62",
+      "type": "psalm",
+      "number": 62,
+      "title": "STILLE ZU GOTT",
+      "text": "Meine Seele ist stille zu Gott, der mir hilft.\n\nDenn er ist mein Fels, meine Hilfe, mein Schutz, dass ich gewiss nicht wanken werde.\n\nWie lange stellt ihr alle einem nach, wollt alle ihn morden, als wäre er eine hangende Wand und eine rissige Mauer?\n\nSie denken nur, wie sie ihn von seiner Höhe stürzen, sie haben Gefallen am Lügen; mit dem Munde segnen sie, aber im Herzen fluchen sie. Sela."
+    },
+    {
+      "id": "psalm_63",
+      "type": "psalm",
+      "number": 63,
+      "title": "GOTTES GUETE IST...",
+      "text": "Gott, du bist mein Gott, den ich suche. Es dürstet meine Seele nach dir, mein Leib verlangt nach dir aus trockenem, dürrem Land, wo kein Wasser ist.\n\nSo schaue ich aus nach dir in deinem Heiligtum, wollte gerne sehen deine Macht und Herrlichkeit.\n\nDenn deine Güte ist besser als Leben; meine Lippen preisen dich.\n\nSo will ich dich loben mein Leben lang und meine Hände in deinem Namen aufheben."
+    },
+    {
+      "id": "psalm_64",
+      "type": "psalm",
+      "number": 64,
+      "title": "BITTE UM SCHUTZ...",
+      "text": "Höre, Gott, meine Stimme in meiner Klage, behüte mein Leben vor dem schrecklichen Feinde.\n\nVerbirg mich vor den Anschlägen der Bösen, vor dem Toben der Übeltäter,\n\ndie ihre Zunge schärfen wie ein Schwert, mit ihren giftigen Worten zielen wie mit Pfeilen,\n\ndass sie heimlich schießen auf den Frommen; plötzlich schießen sie auf ihn ohne alle Scheu."
+    },
+    {
+      "id": "psalm_65",
+      "type": "psalm",
+      "number": 65,
+      "title": "GOTT KROENNT DAS...",
+      "text": "Gott, man lobt dich in der Stille zu Zion, und dir hält man Gelübde.\n\nDu erhörst Gebet; darum kommt alles Fleisch zu dir.\n\nUnsre Missetat drückt uns hart; du wollest unsre Sünde vergeben.\n\nWohl dem, den du erwählst und zu dir lässt, dass er wohne in deinen Vorhöfen; der hat reichen Trost von deinem Hause, deinem heiligen Tempel."
+    },
+    {
+      "id": "psalm_66",
+      "type": "psalm",
+      "number": 66,
+      "title": "DANK FÜR GOTTES...",
+      "text": "Jauchzet Gott, alle Lande!\n\nLobsinget zur Ehre seines Namens; rühmet ihn herrlich!\n\nSprecht zu Gott: Wie wunderbar sind deine Werke! Deine Feinde müssen sich beugen vor deiner großen Macht.\n\nAlles Land bete dich an und lobsinge dir, lobsinge deinem Namen. Sela.\n\nKommt her und sehet an die Werke Gottes, der so wunderbar ist in seinem Tun an den Menschenkindern.\n\nEr verwandelte das Meer in trockenes Land, sie gingen zu Fuß durch den Strom; dort wollen wir uns seiner freuen.\n\nEr herrscht mit seiner Gewalt ewiglich, seine Augen schauen auf die Völker. Die Abtrünnigen können sich nicht erheben. Sela.\n\nLobet, ihr Völker, unsern Gott, lasst seinen Ruhm weit erschallen, der unsre Seelen am Leben erhält und lässt unsere Füße nicht gleiten."
+    },
+    {
+      "id": "psalm_67",
+      "type": "psalm",
+      "number": 67,
+      "title": "GOTTES SEGEN UEBER...",
+      "text": "Gott sei uns gnädig und segne uns, er lasse uns sein Antlitz leuchten, – Sela –\n\ndass man auf Erden erkenne deinen Weg, unter allen Heiden dein Heil.\n\nEs danken dir, Gott, die Völker, es danken dir alle Völker.\n\nDie Völker freuen sich und jauchzen, dass du die Menschen recht richtest und regierst die Völker auf Erden. Sela."
+    },
+    {
+      "id": "psalm_70",
+      "type": "psalm",
+      "number": 70,
+      "title": "HILFERUF GEGEN...",
+      "text": "Eile, Gott, mich zu erretten, Herr, mir zu helfen!\n\nEs sollen sich schämen und zuschanden werden, die mir nach dem Leben trachten; sie sollen zurückweichen und zum Spott werden, die mir mein Unglück gönnen.\n\nSie sollen umkehren um ihrer Schande willen, die über mich schreien: Da, da!\n\nLass deiner sich freuen und fröhlich sein alle, die nach dir fragen; und die dein Heil lieben, lass allewege sagen: Hochgelobt sei Gott!"
+    },
+    {
+      "id": "psalm_72",
+      "type": "psalm",
+      "number": 72,
+      "title": "DER FRIEDEFÜRST UND...",
+      "text": "Gott, gib dein Recht dem König und deine Gerechtigkeit dem Königssohn, dass er dein Volk richte in Gerechtigkeit und deine Elenden nach dem Recht.\n\nLass die Berge Frieden bringen für das Volk und die Hügel Gerechtigkeit.\n\nEr soll den Elenden im Volk Recht schaffen und den Armen helfen und die Bedränger zermalmen.\n\nEr soll leben, solange die Sonne scheint und solange der Mond währt, von Geschlecht zu Geschlecht.\n\nEr soll herabfahren wie der Regen auf die Aue, wie die Tropfen, die das Land feuchten.\n\nZu seinen Zeiten soll blühen die Gerechtigkeit und großer Friede sein, bis der Mond nicht mehr ist.\n\nEr soll herrschen von einem Meer bis ans andere und von dem Strom bis zu den Enden der Erde.\n\nVor ihm sollen sich neigen die Söhne der Wüste, und seine Feinde sollen Staub lecken."
+    },
+    {
+      "id": "psalm_75",
+      "type": "psalm",
+      "number": 75,
+      "title": "GOTT IST RICHTER...",
+      "text": "Wir danken dir, Gott, wir danken dir und verkündigen deine Wunder, dass dein Name so nahe ist.\n\n»Wenn meine Zeit gekommen ist, werde ich recht richten.\n\nDie Erde mag wanken und alle, die darauf wohnen, aber ich halte ihre Säulen fest.« Sela.\n\nIch sprach zu den Ruhmredigen: Rühmt euch nicht so!, und zu den Frevlern: Brüstet euch nicht mit Macht!"
+    },
+    {
+      "id": "psalm_76",
+      "type": "psalm",
+      "number": 76,
+      "title": "GOTT, DER FURCHTBARE...",
+      "text": "Gott ist in Juda bekannt, in Israel ist sein Name herrlich.\n\nSo erstand in Salem sein Zelt und seine Wohnung in Zion.\n\nDort zerbricht er die Pfeile des Bogens, Schild, Schwert und Streitmacht. Sela.\n\nDu bist herrlicher und mächtiger als die ewigen Berge."
+    },
+    {
+      "id": "psalm_77",
+      "type": "psalm",
+      "number": 77,
+      "title": "TROST AUS GOTTES...",
+      "text": "Ich rufe zu Gott und schreie um Hilfe, zu Gott rufe ich, und er erhört mich.\n\nIn der Zeit meiner Not suche ich den Herrn; meine Hand ist des Nachts ausgereckt und lässt nicht ab; denn meine Seele will sich nicht trösten lassen.\n\nIch denke an Gott – und bin betrübt; ich sinne nach – und mein Geist verzagt. Sela.\n\nMeine Augen hältst du, dass sie wachen müssen; ich bin so voll Unruhe, dass ich nicht reden kann.\n\nIch gedenke der uralten Zeiten, der längst vergangenen Jahre.\n\nIch denke des Nachts an mein Saitenspiel und rede mit meinem Herzen, mein Geist muss forschen.\n\nWird denn der Herr auf ewig verstoßen und keine Gnade mehr erweisen?\n\nIst's denn ganz und gar aus mit seiner Güte, und hat die Verheißung für immer ein Ende?\n\nHat Gott vergessen, gnädig zu sein, hat er sein Erbarmen im Zorn verschlossen? Sela."
+    },
+    {
+      "id": "psalm_79",
+      "type": "psalm",
+      "number": 79,
+      "title": "KLAGE UEBER DIE...",
+      "text": "Gott, es sind Heiden in dein Erbe eingefallen;\ndie haben deinen heiligen Tempel entweiht und aus Jerusalem einen Steinhaufen gemacht.\n\nSie haben die Leichname deiner Knechte\nden Vögeln unter dem Himmel zu fressen gegeben und das Fleisch deiner Heiligen den Tieren im Lande.\n\nSie haben ihr Blut vergossen um Jerusalem her wie Wasser, und da war niemand, der sie begrub."
+    },
+    {
+      "id": "psalm_80",
+      "type": "psalm",
+      "number": 80,
+      "title": "GEBET FUER ISRAEL...",
+      "text": "Du Hirte Israels, höre,\nder du Josef hütest wie Schafe! Erscheine, der du thronst über den Cherubim,\n\nvor Ephraim, Benjamin und Manasse! Erwecke deine Kraft und komm uns zu Hilfe!\n\nGott, tröste uns wieder und lass leuchten dein Antlitz, so ist uns geholfen.\n\nHerr, Gott Zebaoth, wie lange willst du zürnen beim Gebet deines Volkes?"
+    },
+    {
+      "id": "psalm_81",
+      "type": "psalm",
+      "number": 81,
+      "title": "AUFRUF ZUR TREUE",
+      "text": "Singet fröhlich Gott, der unsre Stärke ist, jauchzet dem Gott Jakobs!\n\nStimmt an den Gesang und lasst hören die Pauken, liebliche Zithern und Harfen!\n\nBlasет am Neumond die Posaune, am Vollmond, am Tag unsres Festes!\n\nDenn das ist eine Satzung für Israel und eine Ordnung des Gottes Jakobs."
+    },
+    {
+      "id": "psalm_82",
+      "type": "psalm",
+      "number": 82,
+      "title": "DER HOECHTSTE RICHTER",
+      "text": "Gott steht in der Gottesgemeinde und ist Richter unter den Göttern.\n\n»Wie lange wollt ihr unrecht richten und die Frevler vorziehen? Sela.\n\nSchaffet Recht dem Armen und der Waise und helft dem Elenden und Bedürftigen zum Recht.\n\nErrettet den Geringen und Armen und erlöst ihn aus der Gewalt der Frevler.«"
+    },
+    {
+      "id": "psalm_83",
+      "type": "psalm",
+      "number": 83,
+      "title": "FEINDE BEDROHEN...",
+      "text": "Gott, schweige doch nicht! Gott, bleib nicht so still und ruhig!\n\nDenn siehe, deine Feinde toben, und die dich hassen, erheben das Haupt.\n\nSie machen listige Anschläge wider dein Volk und halten Rat wider die, die bei dir sich bergen.\n\n»Wohlan!«, sprechen sie. »Lasst uns sie ausrotten,\ndass sie kein Volk mehr seien und des Namens Israel nicht mehr gedacht werde!«"
+    },
+    {
+      "id": "psalm_84",
+      "type": "psalm",
+      "number": 84,
+      "title": "FREUDE AM HAUSE...",
+      "text": "Wie lieblich sind deine Wohnungen, Herr Zebaoth!\n\nMeine Seele verlangt und sehnt sich nach den Vorhöfen des Herrn; mein Leib und Seele freuen sich in dem lebendigen Gott.\n\nDer Vogel hat ein Haus gefunden und die Schwalbe ein Nest für ihre Jungen – deine Altäre, Herr Zebaoth, mein König und mein Gott.\n\nWohl denen, die in deinem Hause wohnen; die loben dich immerdar. Sela."
+    },
+    {
+      "id": "psalm_85",
+      "type": "psalm",
+      "number": 85,
+      "title": "BITTE UM NEUEN...",
+      "text": "Herr, der du bist vormals gnädig gewesen deinem Lande und hast erlöst die Gefangenen Jakobs;\n\nder du die Missetat vormals vergeben hast deinem Volk und all ihre Sünde bedeckt hast; – Sela –\n\nder du vormals hast all deinen Zorn fahren lassen und dich abgewandt von der Glut deines Zorns:\n\nHilf uns, Gott, unser Heiland, und lass ab von deiner Ungnade über uns!"
+    },
+    {
+      "id": "psalm_86",
+      "type": "psalm",
+      "number": 86,
+      "title": "GEBET IN BEDRAENGNIS",
+      "text": "Herr, neige deine Ohren und erhöre mich; denn ich bin elend und arm.\n\nBewahre meine Seele, denn ich bin dir treu. Hilf du, mein Gott, deinem Knechte, der sich verlässt auf dich.\n\nHerr, sei mir gnädig; denn ich rufe täglich zu dir.\n\nErfreue die Seele deines Knechts; denn nach dir, Herr, verlangt mich."
+    },
+    {
+      "id": "psalm_87",
+      "type": "psalm",
+      "number": 87,
+      "title": "ZION, DIE MUTTER...",
+      "text": "Sie ist fest gegründet auf den heiligen Bergen.\n\nDer Herr liebt die Tore Zions mehr als alle Wohnungen Jakobs.\n\nHerrliche Dinge sagt man von dir, du Stadt Gottes. Sela.\n\n»Ich zähle Ägypten und Babel zu denen, die mich kennen, auch die Philister und Tyrer samt den Kuschitern: Die sind dort geboren.«"
+    },
+    {
+      "id": "psalm_88",
+      "type": "psalm",
+      "number": 88,
+      "title": "GEBET IN VERLASSENHEIT...",
+      "text": "Herr, Gott, mein Heiland, ich schreie Tag und Nacht vor dir.\n\nLass mein Gebet vor dich kommen, neige deine Ohren zu meinem Schreien.\n\nDenn meine Seele ist übervoll an Leiden, und mein Leben ist nahe dem Totenreich.\n\nIch bin denen gleich geachtet, die in die Grube fahren, ich bin wie ein Mann, der keine Kraft mehr hat."
+    },
+    {
+      "id": "psalm_90",
+      "type": "psalm",
+      "number": 90,
+      "title": "ZUFLUCHT IN UNSRER...",
+      "text": "Herr, du bist unsre Zuflucht für und für.\n\nEhe denn die Berge wurden und die Erde und die Welt geschaffen wurden, bist du, Gott, von Ewigkeit zu Ewigkeit.\n\nDer du die Menschen lässest sterben und sprichst: Kommt wieder, Menschenkinder!\n\nDenn tausend Jahre sind vor dir\nwie der Tag, der gestern vergangen ist, und wie eine Nachtwache."
+    },
+    {
+      "id": "psalm_91",
+      "type": "psalm",
+      "number": 91,
+      "title": "UNTER GOTTES SCHUTZ",
+      "text": "Wer unter dem Schirm des Höchsten sitzt und unter dem Schatten des Allmächtigen bleibt,\n\nder spricht zu dem Herrn:\n\nMeine Zuversicht und meine Burg, mein Gott, auf den ich hoffe.\n\nDenn er errettet dich vom Strick des Jägers und von der verderblichen Pest.\n\nEr wird dich mit seinen Fittichen decken,\nund Zuflucht wirst du haben unter seinen Flügeln. Seine Wahrheit ist Schirm und Schild."
+    },
+    {
+      "id": "psalm_92",
+      "type": "psalm",
+      "number": 92,
+      "title": "FREUDE AM LOB...",
+      "text": "Das ist ein köstlich Ding, dem Herrn danken und lobsingen deinem Namen, du Höchster,\n\ndes Morgens deine Gnade und des Nachts deine Wahrheit verkündigen\n\nauf dem Psalter mit zehn Saiten, auf der Harfe und zum Klang der Zither.\n\nDenn, Herr, du lässest mich fröhlich singen von deinen Werken, und ich rühme die Taten deiner Hände."
+    },
+    {
+      "id": "psalm_93",
+      "type": "psalm",
+      "number": 93,
+      "title": "DER HERR IST KOENIG",
+      "text": "Der Herr ist König und herrlich gekleidet;\nder Herr ist gekleidet und umgürtet mit Kraft. Fest steht der Erdkreis, dass er nicht wankt.\n\nVon Anbeginn steht dein Thron fest; du bist ewig.\n\nHerr, die Fluten erheben,\ndie Fluten erheben die Stimme, die Fluten erheben ihr Brausen."
+    },
+    {
+      "id": "psalm_95",
+      "type": "psalm",
+      "number": 95,
+      "title": "RUF ZU ANBETUNG...",
+      "text": "Kommt herzu, lasst uns dem Herrn frohlocken und jauchzen dem Hort unsres Heils!\n\nLasst uns mit Danken vor sein Angesicht kommen und mit Psalmen ihm jauchzen!\n\nDenn der Herr ist ein großer Gott und ein großer König über alle Götter.\n\nDenn in seiner Hand sind die Tiefen der Erde, und die Höhen der Berge sind auch sein."
+    },
+    {
+      "id": "psalm_96",
+      "type": "psalm",
+      "number": 96,
+      "title": "DER SCHÖPFER UND...",
+      "text": "Singet dem Herrn ein neues Lied; singet dem Herrn, alle Welt!\n\nSinget dem Herrn und lobet seinen Namen, verkündet von Tag zu Tag sein Heil!\n\nErzählet unter den Heiden von seiner Herrlichkeit, unter allen Völkern von seinen Wundern!\n\nDenn der Herr ist groß und hoch zu loben, mehr zu fürchten als alle Götter."
+    },
+    {
+      "id": "psalm_97",
+      "type": "psalm",
+      "number": 97,
+      "title": "FREUDE AM KOENIGTUM...",
+      "text": "Der Herr ist König; des freue sich das Erdreich und seien fröhlich die Inseln, so viel ihrer sind.\n\nWolken und Dunkel sind um ihn her, Gerechtigkeit und Recht sind seines Thrones Stütze.\n\nFeuer geht vor ihm her und verzehrt ringsum seine Feinde.\n\nSeine Blitze erleuchten den Erdkreis, das Erdreich sieht es und erschrickt."
+    },
+    {
+      "id": "psalm_98",
+      "type": "psalm",
+      "number": 98,
+      "title": "DER KOENIGLICHE...",
+      "text": "Singet dem Herrn ein neues Lied, denn er tut Wunder. Er schafft Heil mit seiner Rechten und mit seinem heiligen Arm.\n\nDer Herr lässt sein Heil verkündigen; vor den Völkern macht er seine Gerechtigkeit offenbar.\n\nEr gedenkt an seine Gnade und Treue für das Haus Israel, aller Welt Enden sehen das Heil unsres Gottes."
+    },
+    {
+      "id": "psalm_99",
+      "type": "psalm",
+      "number": 99,
+      "title": "DER HEILIGE GOTT",
+      "text": "Der Herr ist König, darum zittern die Völker; er sitzt über den Cherubim, darum bebt die Welt.\n\nDer Herr ist groß in Zion und erhaben über alle Völker.\n\nPreisen sollen sie deinen großen und wunderbaren Namen; denn er ist heilig.\n\nDie Stärke des Königs ist, dass er das Recht liebt. Du hast bestimmt, was richtig ist, du schaffest Recht und Gerechtigkeit in Jakob."
+    },
+    {
+      "id": "psalm_100",
+      "type": "psalm",
+      "number": 100,
+      "title": "AUFRUF ZUM LOB...",
+      "text": "Jauchzet dem Herrn, alle Welt!\n\nDienet dem Herrn mit Freuden, kommt vor sein Angesicht mit Frohlocken!\n\nErkennet, dass der Herr Gott ist! Er hat uns gemacht und nicht wir selbst zu seinem Volk und zu Schafen seiner Weide.\n\nGehet zu seinen Toren ein mit Danken,\nzu seinen Vorhöfen mit Loben; danket ihm, lobet seinen Namen!"
+    },
+    {
+      "id": "psalm_101",
+      "type": "psalm",
+      "number": 101,
+      "title": "DIE VERPFLICHTUNG...",
+      "text": "Von Gnade und Recht will ich singen und dir, Herr, Lob sagen.\n\nIch will mich halten an den rechten Weg.\n\nWann kommst du zu mir? Ich wandle mit lauterem Herzen in meinem Hause.\n\nIch nehme mir keine böse Sache vor; ich hasse es, Unrecht zu tun, das soll nicht an mir haften."
+    },
+    {
+      "id": "psalm_108",
+      "type": "psalm",
+      "number": 108,
+      "title": "LOB GOTTES UND...",
+      "text": "Gott, mein Herz ist bereit, ich will singen und spielen. Wach auf, meine Seele!\n\nWach auf, Psalter und Harfe! Ich will das Morgenrot wecken.\n\nIch will dir danken, Herr, unter den Völkern, ich will dir lobsingen unter den Leuten.\n\nDenn deine Gnade reicht, so weit der Himmel ist, und deine Treue, so weit die Wolken gehen."
+    },
+    {
+      "id": "psalm_110",
+      "type": "psalm",
+      "number": 110,
+      "title": "DER EWIGE KOENIG...",
+      "text": "Der Herr sprach zu meinem Herrn:\n\n»Setze dich zu meiner Rechten, bis ich deine Feinde zum Schemel unter deine Füße lege.«\n\nDer Herr wird das Zepter deiner Macht ausstrecken aus Zion. Herrsche inmitten deiner Feinde!\n\nWenn du dein Heer aufbietest, wird dir dein Volk willig folgen in heiligem Schmuck. Aus dem Schoß der Morgenröte habe ich dich geboren wie den Tau."
+    },
+    {
+      "id": "psalm_111",
+      "type": "psalm",
+      "number": 111,
+      "title": "PREIS DER GOTTES...",
+      "text": "Halleluja! Ich danke dem Herrn von ganzem Herzen im Rate der Frommen und in der Gemeinde.\n\nGroß sind die Werke des Herrn; wer sie erforscht, der hat Freude daran.\n\nWas er tut, das ist herrlich und prächtig, und seine Gerechtigkeit bleibt ewiglich.\n\nEr hat ein Gedächtnis gestiftet seiner Wunder, der gnädige und barmherzige Herr."
+    },
+    {
+      "id": "psalm_112",
+      "type": "psalm",
+      "number": 112,
+      "title": "PREIS DER GOTTES...",
+      "text": "Halleluja! Wohl dem, der den Herrn fürchtet, der große Freude hat an seinen Geboten!\n\nSein Geschlecht wird gewaltig sein im Lande; die Kinder der Frommen werden gesegnet sein.\n\nReichtum und Fülle wird in ihrem Hause sein, und ihre Gerechtigkeit bleibt ewiglich.\n\nDen Frommen geht das Licht auf in der Finsternis, gnädig, barmherzig und gerecht."
+    },
+    {
+      "id": "psalm_113",
+      "type": "psalm",
+      "number": 113,
+      "title": "GOTTES HOHEIT UND...",
+      "text": "Halleluja! Lobet, ihr Knechte des Herrn, lobet den Namen des Herrn!\n\nGelobt sei der Name des Herrn von nun an bis in Ewigkeit!\n\nVom Aufgang der Sonne bis zu ihrem Niedergang sei gelobet der Name des Herrn!\n\nDer Herr ist hoch über alle Völker; seine Herrlichkeit reicht, so weit der Himmel ist."
+    },
+    {
+      "id": "psalm_114",
+      "type": "psalm",
+      "number": 114,
+      "title": "GOTTES WUNDER BEIM...",
+      "text": "Als Israel aus Ägypten zog, das Haus Jakob aus dem fremden Volk,\n\nda wurde Juda sein Heiligtum, Israel sein Königreich.\n\nDas Meer sah es und floh, der Jordan wandte sich zurück.\n\nDie Berge hüpften wie die Widder, die Hügel wie die jungen Schafe."
+    },
+    {
+      "id": "psalm_115",
+      "type": "psalm",
+      "number": 115,
+      "title": "GOTT ALLEIN DIE...",
+      "text": "Nicht uns, Herr, nicht uns,\n\nsondern deinem Namen gib Ehre um deiner Gnade und Treue willen!\n\nWarum sollen die Heiden sagen: Wo ist denn ihr Gott?\n\nUnser Gott ist im Himmel; er kann schaffen, was er will.\n\nIhre Götzen aber sind Silber und Gold, von Menschenhänden gemacht."
+    },
+    {
+      "id": "psalm_116",
+      "type": "psalm",
+      "number": 116,
+      "title": "DANK FUER RETTUNG...",
+      "text": "Das ist mir lieb, dass der Herr meine Stimme und mein Flehen hört.\n\nDenn er neigte sein Ohr zu mir; darum will ich mein Leben lang ihn anrufen.\n\nStricke des Todes hatten mich umfangen,\n\ndes Totenreichs Schrecken hatten mich getroffen; ich kam in Jammer und Not.\n\nAber ich rief an den Namen des Herrn: Ach, Herr, errette mich!"
+    },
+    {
+      "id": "psalm_117",
+      "type": "psalm",
+      "number": 117,
+      "title": "AUFRUF AN DIE...",
+      "text": "Lobet den Herrn, alle Heiden! Preiset ihn, alle Völker!\n\nDenn seine Gnade und Wahrheit waltet über uns in Ewigkeit. Halleluja!"
+    },
+    {
+      "id": "psalm_120",
+      "type": "psalm",
+      "number": 120,
+      "title": "HILFERUF GEGEN...",
+      "text": "Ich rufe zu dem Herrn in meiner Not und er erhört mich.\n\nHerr, errette mich von den Lügenmäulern, von den falschen Zungen.\n\nWas soll er dir antun, du falsche Zunge, und was dir noch geben?\n\nScharfe Pfeile eines Starken und feurige Kohlen!"
+    },
+    {
+      "id": "psalm_121",
+      "type": "psalm",
+      "number": 121,
+      "title": "DER TREUE MENSCHEN...",
+      "text": "Ich hebe meine Augen auf zu den Bergen. Woher kommt mir Hilfe?\n\nMeine Hilfe kommt vom Herrn, der Himmel und Erde gemacht hat.\n\nEr wird deinen Fuß nicht gleiten lassen, und der dich behütet, schläft nicht.\n\nSiehe, der Hüter Israels schläft noch schlummert nicht."
+    },
+    {
+      "id": "psalm_122",
+      "type": "psalm",
+      "number": 122,
+      "title": "EIN SEGENSWUNSCH...",
+      "text": "Ich freute mich über die, die mir sagten: Lasset uns ziehen zum Hause des Herrn!\n\nNun stehen unsere Füße in deinen Toren, Jerusalem.\n\nJerusalem ist gebaut als eine Stadt, in der man zusammenkommen soll,\n\nwohin die Stämme hinaufziehen, die Stämme des Herrn, wie es geboten ist dem Volke Israel, zu preisen den Namen des Herrn."
+    },
+    {
+      "id": "psalm_123",
+      "type": "psalm",
+      "number": 123,
+      "title": "AUFBLICK ZU GOTTES...",
+      "text": "Ich hebe meine Augen auf zu dir, der du im Himmel thronst.\n\nSiehe, wie die Augen der Knechte auf die Hand ihrer Herren sehen, wie die Augen der Magd auf die Hand ihrer Herrin, so sehen unsre Augen auf den Herrn, unsern Gott, bis er uns gnädig werde.\n\nSei uns gnädig, Herr, sei uns gnädig; denn übersatt sind wir der Verachtung."
+    },
+    {
+      "id": "psalm_124",
+      "type": "psalm",
+      "number": 124,
+      "title": "DER HELFER IN...",
+      "text": "Wäre der Herr nicht bei uns – so sage Israel –,\n\nwäre der Herr nicht bei uns, wenn Menschen wider uns aufstehen,\n\nso verschlängen sie uns lebendig, wenn ihr Zorn über uns entbrennt;\n\nso ersäufte uns Wasser, Ströme gingen über unsre Seele."
+    },
+    {
+      "id": "psalm_125",
+      "type": "psalm",
+      "number": 125,
+      "title": "DER HERR IST UM...",
+      "text": "Die auf den Herrn hoffen, werden nicht fallen, sondern ewig bleiben wie der Berg Zion.\n\nUm Jerusalem her sind Berge, und der Herr ist um sein Volk her von nun an bis in Ewigkeit.\n\nDenn das Zepter des Frevels wird nicht bleiben\n\nüber dem Erbteil der Gerechten, damit die Gerechten ihre Hände nicht ausstrecken zur Ungerechtigkeit."
+    },
+    {
+      "id": "psalm_126",
+      "type": "psalm",
+      "number": 126,
+      "title": "DER HERR ERLÖST...",
+      "text": "Wenn der Herr die Gefangenen Zions erlösen wird, so werden wir sein wie die Träumenden.\n\nDann wird unser Mund voll Lachens und unsre Zunge voll Rühmens sein. Da wird man sagen unter den Völkern: Der Herr hat Großes an ihnen getan!\n\nDer Herr hat Großes an uns getan; des sind wir fröhlich."
+    },
+    {
+      "id": "psalm_127",
+      "type": "psalm",
+      "number": 127,
+      "title": "AN GOTTES SEGEN...",
+      "text": "Wenn der Herr nicht das Haus baut, so arbeiten umsonst, die daran bauen. Wenn der Herr nicht die Stadt behütet, so wacht der Wächter umsonst.\n\nEs ist umsonst, dass ihr früh aufsteht und hernach lange sitzet und esset euer Brot mit Sorgen; denn seinen Freunden gibt er es im Schlaf.\n\nSiehe, Kinder sind eine Gabe des Herrn, und Leibesfrucht ist ein Geschenk."
+    },
+    {
+      "id": "psalm_128",
+      "type": "psalm",
+      "number": 128,
+      "title": "HAUSSEGEN",
+      "text": "Wohl dem, der den Herrn fürchtet und auf seinen Wegen geht!\n\nDu wirst dich nähren von deiner Hände Arbeit; wohl dir, du hast's gut.\n\nDeine Frau wird sein wie ein fruchtbarer Weinstock drinnen in deinem Hause, deine Kinder wie junge Ölbäume um deinen Tisch her.\n\nSiehe, so wird gesegnet der Mann, der den Herrn fürchtet."
+    },
+    {
+      "id": "psalm_129",
+      "type": "psalm",
+      "number": 129,
+      "title": "HOFFNUNG IN DER...",
+      "text": "Sie haben mich oft bedrängt von meiner Jugend auf – so sage Israel –,\n\nsie haben mich oft bedrängt von meiner Jugend auf; aber sie haben mich nicht überwältigt.\n\nDie Pflüger haben auf meinem Rücken geackert und ihre Furchen lang gezogen.\n\nDer Herr, der gerecht ist, hat der Frevler Stricke zerhauen."
+    },
+    {
+      "id": "psalm_130",
+      "type": "psalm",
+      "number": 130,
+      "title": "AUS TIEFER NOT",
+      "text": "Aus der Tiefe rufe ich, Herr, zu dir.\n\nHerr, höre meine Stimme! Lass deine Ohren merken auf die Stimme meines Flehens!\n\nWenn du, Herr, Sünden anrechnen willst – Herr, wer wird bestehen?\n\nDenn bei dir ist die Vergebung, dass man dich fürchte."
+    },
+    {
+      "id": "psalm_131",
+      "type": "psalm",
+      "number": 131,
+      "title": "MIT GOTT IN...",
+      "text": "Herr, mein Herz ist nicht hoffärtig, und meine Augen sind nicht stolz. Ich gehe nicht um mit großen Dingen, die mir zu wunderbar sind.\n\nJa, ich ließ meine Seele still und ruhig werden; wie ein kleines Kind bei seiner Mutter, wie ein kleines Kind, so ist meine Seele in mir.\n\nIsrael, hoffe auf den Herrn von nun an bis in Ewigkeit!"
+    },
+    {
+      "id": "psalm_132",
+      "type": "psalm",
+      "number": 132,
+      "title": "DAS HEILIGTUM AUF...",
+      "text": "Gedenke, Herr, an David und all seine Mühsal,\n\nder dem Herrn geschworen und gelobt hat dem Mächtigen Jakobs:\n\nIch will nicht in das Zelt meines Hauses gehen noch mich aufs Lager meines Bettes legen,\n\nich will meine Augen nicht schlafen lassen noch meine Augenlider schlummern."
+    },
+    {
+      "id": "psalm_133",
+      "type": "psalm",
+      "number": 133,
+      "title": "SEGEN DER BRUEDERLICHEN...",
+      "text": "Siehe, wie fein und lieblich ist's, wenn Brüder einträchtig beieinander wohnen!\n\nEs ist wie das feine Salböl auf dem Haupte Aarons,\n\ndas herabfließt in seinen Bart, das herabfließt zum Saum seines Kleides,\n\nwie der Tau, der vom Hermon herabfällt auf die Berge Zions! Denn dort verheißt der Herr Segen und Leben bis in Ewigkeit."
+    },
+    {
+      "id": "psalm_134",
+      "type": "psalm",
+      "number": 134,
+      "title": "NÄCHTLICHES LOBLIED...",
+      "text": "Wohlan, lobet den Herrn, alle Knechte des Herrn, die ihr steht des Nachts im Hause des Herrn!\n\nHebet eure Hände auf im Heiligtum und lobet den Herrn!\n\nDer Herr segne dich aus Zion, der Himmel und Erde gemacht hat!"
+    },
+    {
+      "id": "psalm_137",
+      "type": "psalm",
+      "number": 137,
+      "title": "KLAGE DER GEFANGENEN...",
+      "text": "An den Wassern zu Babel saßen wir und weinten, wenn wir an Zion gedachten.\n\nUnsere Harfen hängten wir an die Weiden im Lande.\n\nDenn dort hießen uns singen, die uns gefangen hielten, und in unserm Heulen fröhlich sein: »Singet uns ein Lied von Zion!«\n\nWie könnten wir des Herrn Lied singen in fremdem Lande?\n\nVergesse ich dein, Jerusalem, so werde meine Rechte vergessen.\n\nMeine Zunge soll an meinem Gaumen kleben, wenn ich deiner nicht gedenke, wenn ich nicht lasse Jerusalem meine höchste Freude sein.\n\nHerr, vergiss den Söhnen Edom nicht den Tag Jerusalems, da sie sagten: »Reißt nieder, reißt nieder bis auf den Grund!«\n\nTochter Babel, du Verwüsterin, wohl dem, der dir vergilt, was du uns getan hast!\n\nWohl dem, der deine jungen Kinder nimmt und sie am Felsen zerschmettert!"
+    },
+    {
+      "id": "psalm_138",
+      "type": "psalm",
+      "number": 138,
+      "title": "DANK FUER GOTTES...",
+      "text": "Ich danke dir von ganzem Herzen, vor den Göttern will ich dir lobsingen.\n\nIch will anbeten zu deinem heiligen Tempel hin und deinen Namen preisen für deine Güte und Treue; denn du hast dein Wort herrlich gemacht um deines Namens willen.\n\nWenn ich dich anrufe, so erhörst du mich und gibst meiner Seele große Kraft."
+    },
+    {
+      "id": "psalm_140",
+      "type": "psalm",
+      "number": 140,
+      "title": "BITTE UM RETTUNG...",
+      "text": "Errette mich, Herr, von den bösen Menschen; behüte mich vor den Gewalttätigen,\n\ndie Böses planen in ihrem Herzen und täglich Krieg erregen.\n\nSie schärfen ihre Zunge wie eine Schlange, Otterngift ist unter ihren Lippen. Sela.\n\nBewahre mich, Herr, vor den Händen des Frevlers; behüte mich vor den Gewalttätigen, die mich zu Fall bringen wollen."
+    },
+    {
+      "id": "psalm_141",
+      "type": "psalm",
+      "number": 141,
+      "title": "BITTE UM BEWAHRUNG",
+      "text": "Herr, ich rufe zu dir, eile zu mir; vernimm meine Stimme, wenn ich dich anrufe.\n\nMein Gebet möge vor dir gelten als ein Räucheropfer, das Aufheben meiner Hände als ein Abendopfer.\n\nHerr, behüte meinen Mund und bewahre meine Lippen!\n\nNeige mein Herz nicht zum Bösen,\ndass ich nicht in Frevel lebe gemeinsam mit Übeltätern; dass ich nicht esse von ihren leckeren Speisen."
+    },
+    {
+      "id": "psalm_142",
+      "type": "psalm",
+      "number": 142,
+      "title": "HILFERUF IN SCHWERER...",
+      "text": "Ich schreie zum Herrn mit meiner Stimme, ich flehe zum Herrn mit meiner Stimme.\n\nIch schütte meine Klage vor ihm aus und zeige an vor ihm meine Not.\n\nWenn mein Geist in Ängsten ist, so kennst du doch meinen Pfad. Sie legen mir Schlingen auf den Weg, den ich gehe.\n\nSchau zur Rechten und sieh: Da will mich niemand kennen. Ich kann nicht entfliehen, niemand nimmt sich meiner an."
+    },
+    {
+      "id": "psalm_143",
+      "type": "psalm",
+      "number": 143,
+      "title": "BITTE UM VERSCHONUNG...",
+      "text": "Herr, erhöre mein Gebet,\n\nvernimm mein Flehen um deiner Treue willen, erhöre mich um deiner Gerechtigkeit willen,\n\nund geh nicht ins Gericht mit deinem Knecht; denn vor dir ist kein Lebendiger gerecht.\n\nDenn der Feind verfolgt meine Seele und schlägt mein Leben zu Boden, er legt mich ins Finstere wie die, die lange schon tot sind."
+    },
+    {
+      "id": "psalm_144",
+      "type": "psalm",
+      "number": 144,
+      "title": "GEBET UM RETTUNG...",
+      "text": "Gelobt sei der Herr, mein Fels, der meine Hände kämpfen lehrt und meine Fäuste, Krieg zu führen,\n\nmeine Hilfe und meine Burg, mein Schutz und mein Erretter, mein Schild, auf den ich traue, der mein Volk unter mich zwingt.\n\nHerr, was ist der Mensch, dass du dich seiner annimmst, und des Menschen Kind, dass du ihn so beachtest?"
+    },
+    {
+      "id": "psalm_146",
+      "type": "psalm",
+      "number": 146,
+      "title": "GOTTES EWIGE TREUE",
+      "text": "Halleluja! Lobe den Herrn, meine Seele!\n\nIch will den Herrn loben, solange ich lebe, und meinem Gott lobsingen, solange ich bin.\n\nVerlasset euch nicht auf Fürsten; sie sind Menschen, die können ja nicht helfen.\n\nDenn des Menschen Geist muss davon,\nund er muss wieder zu Erde werden; dann sind verloren alle seine Pläne."
+    },
+    {
+      "id": "psalm_147",
+      "type": "psalm",
+      "number": 147,
+      "title": "GOTTES WALTEN IN...",
+      "text": "Lobet den Herrn!\n\nDenn unsern Gott loben, das ist ein köstlich Ding, ihn loben ist lieblich und schön.\n\nDer Herr baut Jerusalem auf und bringt zusammen die Verstreuten Israels.\n\nEr heilt, die zerbrochenen Herzens sind, und verbindet ihre Wunden."
+    },
+    {
+      "id": "psalm_148",
+      "type": "psalm",
+      "number": 148,
+      "title": "GOTTES LOB IM...",
+      "text": "Halleluja! Lobet im Himmel den Herrn, lobet ihn in der Höhe!\n\nLobet ihn, alle seine Engel, lobet ihn, all sein Heer!\n\nLobet ihn, Sonne und Mond, lobet ihn, alle leuchtenden Sterne!\n\nLobet ihn, ihr Himmel aller Himmel und ihr Wasser über dem Himmel!"
+    },
+    {
+      "id": "psalm_149",
+      "type": "psalm",
+      "number": 149,
+      "title": "ZION LOBE DEN...",
+      "text": "Halleluja! Singet dem Herrn ein neues Lied; die Gemeinde der Heiligen soll ihn loben.\n\nIsrael freue sich seines Schöpfers, die Kinder Zions seien fröhlich über ihren König.\n\nSie sollen loben seinen Namen im Reigen, mit Pauken und Harfen sollen sie ihm spielen.\n\nDenn der Herr hat Wohlgefallen an seinem Volk, er hilft den Elenden herrlich."
+    },
+    {
+      "id": "psalm_150",
+      "type": "psalm",
+      "number": 150,
+      "title": "DAS GROSSE HALLELUJA",
+      "text": "Halleluja! Lobet Gott in seinem Heiligtum, lobet ihn in der Feste seiner Macht!\n\nLobet ihn für seine Taten, lobet ihn in seiner großen Herrlichkeit!\n\nLobet ihn mit Posaunen, lobet ihn mit Psalter und Harfen!\n\nLobet ihn mit Pauken und Reigen, lobet ihn mit Saiten und Pfeifen!"
+    },
+    {
+      "id": "quote_002",
+      "type": "quote",
+      "author": "Teresa Von Avila",
+      "title": "TERESA VON AVILA",
+      "text": "Wenn es im Himmel viele Wohnungen gibt, so gibt es auch viele Wege, um dorthin zu gelangen."
+    },
+    {
+      "id": "quote_003",
+      "type": "quote",
+      "author": "St. Silouane L'Athonite",
+      "title": "ST. SILOUANE L'ATHONITE",
+      "text": "Wenn einer viel betet und hungert, die Feindesliebe aber nicht hat, kann er den Seelenfrieden nicht besitzen."
+    },
+    {
+      "id": "quote_004",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Die reine Erkenntnis ist denen unbekannt, die nicht frei sind von ihrem Ich und von allen irdischen Gütern."
+    },
+    {
+      "id": "quote_005",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Wir müssen Gott als Form ohne Form verstehen, und als Substanz ohne Substanz, denn Er hat keine Formen."
+    },
+    {
+      "id": "quote_006",
+      "type": "quote",
+      "author": "St. Silouane L'Athonite",
+      "title": "ST. SILOUANE L'ATHONITE",
+      "text": "Gottes Geist lehrt uns, überall zu beten, selbst in der Wüste, für alle Menschen, für die ganze Welt."
+    },
+    {
+      "id": "quote_007",
+      "type": "quote",
+      "author": "St. Silouane L'Athonite",
+      "title": "St. Silouane l'Athonite",
+      "text": "Wenn du in dir den göttlichen Frieden und die allumfassende Liebe fühlst, ist deine Seele schon Gott ähnlich."
+    },
+    {
+      "id": "quote_008",
+      "type": "quote",
+      "author": "Jesus Christ",
+      "title": "JESUS CHRIST",
+      "text": "Wacht und betet, damit ihr nicht in Versuchung geratet.\n\nDer Geist ist willig, aber das Fleisch ist schwach."
+    },
+    {
+      "id": "quote_009",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Eins mit dem einen, eins aus dem einen, eins in dem einen, und in dem einen eins auf ewig."
+    },
+    {
+      "id": "quote_010",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "In Wahrheit: Verließe ein Mensch ein Königreich und die ganze Welt, behielte aber sich selbst, so hätte er nichts verlassen."
+    },
+    {
+      "id": "quote_011",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Denn der Lohn der Sünde ist der Tod, die Gabe Gottes aber ist das ewige Leben in Christus Jesus, unserem Herrn."
+    },
+    {
+      "id": "quote_012",
+      "type": "quote",
+      "author": "St. Silouane L'Athonite",
+      "title": "ST. SILOUANE L'ATHONITE",
+      "text": "Denn der Herr ist in mir und hat mich ihm ähnlich gemacht.\n\nDer Herr verherrlicht den Menschen und macht ihn sich ähnlich."
+    },
+    {
+      "id": "quote_013",
+      "type": "quote",
+      "author": "St Symeon Der Neue Theologe",
+      "title": "ST SYMEON DER NEUE THEOLOGE",
+      "text": "Die Seele kann nicht leben, ausser sie ist unaussprechbar und ohne Verwirrung vereinigt mit Gott, der in Wirklichkeit das ewige Leben ist."
+    },
+    {
+      "id": "quote_014",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Sobald der Mensch sich von den zeitlichen Dingen abwendet und sich seinem Inneren zuwendet, gewahrt er ein himmlisches Licht, das vom Himmel kommt."
+    },
+    {
+      "id": "quote_015",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Eine aufrichtige und vollkommene Selbstverleugnung ist eine Tugend, die allen anderen Tugenden vorzuziehen ist.\n\nKein Werk von Wichtigkeit kann ohne sie getan werden."
+    },
+    {
+      "id": "quote_016",
+      "type": "quote",
+      "author": "Teresa Von Avila",
+      "title": "TERESA VON AVILA",
+      "text": "Die Dämonen bieten diese Nattern an, nämlich die weltlichen Dinge.\n\nSie stellen diese Freuden so dar, als ob sie in einer Weise ewig wären."
+    },
+    {
+      "id": "quote_017",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Gott ist weder Sein noch Verstand, noch kennt er dies oder das.\n\nDarum ist Gott leer von allen Dingen, und darum ist er alle Dinge."
+    },
+    {
+      "id": "quote_018",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Gehe ganz aus dir hinaus aus Liebe zu Gott, und Gott wird ganz aus sich hinausgehen aus Liebe zu dir.\n\nWas dann bleibt, ist die schlichte Einheit."
+    },
+    {
+      "id": "quote_019",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Mit einem Wort: Hör nie auf mit diesen drei Dingen: Glaube, Hoffnung und Liebe.\n\nUnd wisse, dass das Größte dieser drei Dinge immer die Liebe sein wird."
+    },
+    {
+      "id": "quote_020",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Und seid nicht dieser Welt verhaftet!\n\nSondern seid umgewandelt durch die Erneuerung Eures Geistes, damit Ihr prüft, was gut ist und annehmbar und vollständig — der Wille Gottes."
+    },
+    {
+      "id": "quote_021",
+      "type": "quote",
+      "author": "St. Silouane L'Athonite",
+      "title": "ST. SILOUANE L'ATHONITE",
+      "text": "Ich begehre nichts Anderes, als für die anderen zu beten so, wie ich für mich selbst bete.\n\nFür die Menschen zu beten heißt, sein eigenes Herzblut zu geben."
+    },
+    {
+      "id": "quote_022",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "In der Seele gibt es ein starkes Schloss, in das selbst der Blick des Gottes in drei Personen nicht eindringen kann.\n\nEs ist dies der Ort der reinen Einheit."
+    },
+    {
+      "id": "quote_023",
+      "type": "quote",
+      "author": "Teresa Von Avila",
+      "title": "TERESA VON AVILA",
+      "text": "Die Seele darf nicht über das Verstehen nachdenken und sich selbst freimachen, hinein in die Arme der Liebe.\n\nDann wird seine Heiligkeit lehren, was als nächstes zu tun ist."
+    },
+    {
+      "id": "quote_024",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Denn aus Gnade seid ihr durch den Glauben gerettet, nicht aus eigener Kraft — Gott hat es geschenkt —, nicht auf Grund eurer Werke, damit keiner sich rühmen kann."
+    },
+    {
+      "id": "quote_025",
+      "type": "quote",
+      "author": "Ramakrishna",
+      "title": "RAMAKRISHNA",
+      "text": "Jeder kann Erkenntnis erlangen.\n\nEs gibt zwei Wesenheiten: jivatma, die individuelle Seele, und Paramatma, die höchste Seele.\n\nDurch Gebet können alle individuellen Seelen mit der höchsten Seele vereinigt werden."
+    },
+    {
+      "id": "quote_026",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Um Gott durch die Seele wahrzunehmen, muss sie blind sein.\n\nDeshalb sagte er (hl. Paulus): Er sah das Nichts, von dessen Licht alles Licht kommt, von dessen Substanz alle Substanz kommt."
+    },
+    {
+      "id": "quote_027",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Ohne Glauben aber ist es unmöglich, (Gott) zu gefallen; denn wer zu Gott kommen will, muss glauben, dass er ist und dass er denen, die ihn suchen, ihren Lohn geben wird."
+    },
+    {
+      "id": "quote_028",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Jede Züchtigung scheint zwar für den Augenblick nicht Freude zu bringen, sondern Schmerz; später aber schenkt sie denen, die durch diese Schule gegangen sind, als Frucht den Frieden und die Gerechtigkeit."
+    },
+    {
+      "id": "quote_029",
+      "type": "quote",
+      "author": "St Symeon Der Neue Theologe",
+      "title": "ST SYMEON DER NEUE THEOLOGE",
+      "text": "Die Armen im Geist haben keine Verhaftung an den Dingen, die gegenwärtig sind.\n\nSie sind nicht einmal mit Gedanken leidenschaftlich mit diesen Dingen befasst, noch daran interessiert, das einfachste Vergnügen auszudehnen."
+    },
+    {
+      "id": "quote_030",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Ich werde die edlen Seelen in die Einsamkeit führen, und dort werde ich in ihrem Herzen sprechen.\n\nEins mit dem einen, eins vom einen und im einen, eins er selbst auf ewig."
+    },
+    {
+      "id": "quote_031",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Um Gott zu finden, gibt es keinen besseren Rat, als Gott zu lassen.\n\nOb der Mensch in die Ferne oder in die Nähe geht, Gott entfernt sich niemals; er bleibt immer nahe."
+    },
+    {
+      "id": "quote_032",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Gott hat die Seele auf Freiheit und Eigenständigkeit ausgerichtet, so, dass er ihr über ihren freien Willen hinaus nichts aufzwingen will; auch will er von ihr nichts fordern, was sie nicht will."
+    },
+    {
+      "id": "quote_033",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Niemals entsteht in dir eine Unruhe, die ihren Ursprung nicht, bewusst oder unbewusst, im eigenen Willen hat.\n\nDu selbst aber bist das Hindernis in den Dingen: Deine Haltung gegenüber den Dingen ist verkehrt."
+    },
+    {
+      "id": "quote_034",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Niemals hat jemand etwas so sehr gewünscht, wie Gott wünscht, jemanden zur Erkenntnis Gottes zu führen.\n\nGott ist uns nahe, wir aber sind sehr fern von ihm.\n\nLasst in euch Gott Gott sein."
+    },
+    {
+      "id": "quote_035",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Dort, wo das Geschöpf aufhört, dort beginnt Gottes Wesen.\n\nAlles, was Gott von dir in dringlichster Weise verlangt, ist, aus dir hinauszugehen, wo du Geschöpf bist, und Gott in dir Gott sein zu lassen."
+    },
+    {
+      "id": "quote_036",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Weil wir alle Teile eines Körpers sind und alle Teile nicht die gleiche Aufgabe haben, deshalb sind wir, obgleich wir viele sind, ein Körper in Christus, und jeder einzelne Teil ist Teil des anderen."
+    },
+    {
+      "id": "quote_037",
+      "type": "quote",
+      "author": "Nicephorus Der Einsame",
+      "title": "NICEPHORUS DER EINSAME",
+      "text": "Dann sieht ein Mensch, dass das Königreich Gottes in uns ist.\n\nUnd wenn er das jetzt in sich selbst sieht, bemüht er sich mit reinem Gebet es zu halten und es dort zu stärken."
+    },
+    {
+      "id": "quote_038",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Man kann sich die Hitze ohne das Feuer vorstellen und das Licht ohne die Sonne; doch kann man sich Gott nicht ohne die Seele noch die Seele ohne Gott denken, so sehr sind sie eins."
+    },
+    {
+      "id": "quote_039",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Das Auge, mit dem ich Gott sehe, ist dasselbe, mit dem Gott mich sieht.\n\nMein Auge und Gottes Auge sind ein und dasselbe im Sehen, ein und dasselbe im Wissen, ein und dasselbe im Lieben."
+    },
+    {
+      "id": "quote_040",
+      "type": "quote",
+      "author": "Teresa Von Avila",
+      "title": "TERESA VON AVILA",
+      "text": "Sicher haben Sie schon manche Gebetsbücher gesehen, in denen der Seele geraten wird, in sich selbst einzutreten.\n\nNun, genau darum geht es.\n\nDenn nach meinem besten Verständnis ist das Gebet das Eingangstor zu diesem Schloss."
+    },
+    {
+      "id": "quote_041",
+      "type": "quote",
+      "author": "Archimandrite Sophrony",
+      "title": "ARCHIMANDRITE SOPHRONY",
+      "text": "Gewiss wird es nicht unnötig sein zu präzisieren, dass das Gebet im Namen Jesu nichts Automatisches oder Magisches an sich hat.\n\nWenn wir keine Anstrengungen machen, seine Gebote zu halten, rufen wir seinen Namen vergebens an."
+    },
+    {
+      "id": "quote_042",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Und wer ist wohl edler als der, welcher zur Hälfte aus dem geboren ist, was die Welt an höchstem und bestem bietet, und zur anderen Hälfte aus den innersten Tiefen der göttlichen Natur und der göttlichen Einsamkeit."
+    },
+    {
+      "id": "quote_043",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Der Augenblick, als Gott den ersten Menschen schuf, und der Augenblick, in dem der letzte Mensch verschwinden muss, und der Augenblick, in dem ich spreche, sie sind in Gott gleich und sind nicht mehr als ein Augenblick."
+    },
+    {
+      "id": "quote_044",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Wahrlich, du weißt, dass du der Tempel des Herrn bist, wo der Geist Gottes wohnt.\n\nWer den Tempel des Herrn zerstört, wird selbst durch Gott zerstört, denn der Tempel des Herrn ist heilig; und du bist dieser Tempel."
+    },
+    {
+      "id": "quote_045",
+      "type": "quote",
+      "author": "Archimandrite Sophrony",
+      "title": "ARCHIMANDRITE SOPHRONY",
+      "text": "Das Schlachtfeld gegen das Böse, das kosmische Böse, befindet sich in unserem eigenen Herzen; denn die tiefste Wurzel der Sünde liegt im Hochmut...dieser wahren Saat des Todes, die auf der ganzen Menschheit mit dem Dunkel der Verzweiflung lastet."
+    },
+    {
+      "id": "quote_046",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Wir aber erwarten die erhoffte Gerechtigkeit kraft des Geistes und auf Grund des Glaubens.\n\nDenn in Christus Jesus kommt es nicht darauf an, beschnitten oder unbeschnitten zu sein, sondern darauf, den Glauben zu haben, der in der Liebe wirksam ist."
+    },
+    {
+      "id": "quote_047",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Denn was man von Gott erkennen kann, ist ihnen offenbar; Gott hat es ihnen offenbart.\n\nSeit Erschaffung der Welt wird seine unsichtbare Wirklichkeit an den Werken der Schöpfung mit der Vernunft wahrgenommen, seine ewige Macht und Gottheit.\n\nDaher sind sie unentschuldbar."
+    },
+    {
+      "id": "quote_048",
+      "type": "quote",
+      "author": "St. Silouane L'Athonite",
+      "title": "ST. SILOUANE L'ATHONITE",
+      "text": "Wenn wir uns angewöhnen, aus ganzem Herzen für unsere Feinde zu beten und sie zu lieben, wird Friede immer in unserer Seele sein.\n\nVor Gott ist es ein großes Werk, zu beten für die, welche uns beleidigen und uns Leid verursachen."
+    },
+    {
+      "id": "quote_049",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Oh meine Seele, geh fort!\n\nGott, tritt ein!\n\nDunkel mein ganzes Wesen in Gott, der der Nicht-Mensch ist.\n\nDunkel in diesem unergrün dlich tiefen Fluss!\n\nFliehe ich dich, so kommst du zu mir.\n\nVerliere ich mich, so finde ich dich.\n\nDich, über alle Wesen."
+    },
+    {
+      "id": "quote_050",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Am Anfang, jenseits des Sinns, da ist das Verb.\n\nOh reicher Schatz, wo der Anfang den Anfang gebiert.\n\nOh Herz des Vaters, aus dem mit großer Freude unaufhörlich das Verb fließt!\n\nUnd doch bewahrt diese Brust in sich das Verb.\n\nDas ist wahr."
+    },
+    {
+      "id": "quote_051",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Gehen wir über zur Frage, was Gegenstand der reinen Loslösung ist.\n\nDas ist nicht dies oder das.\n\nDie Loslösung tendiert zu einem reinen Nichts, denn sie richtet sich auf den höchstmöglichen Zustand aus, in dem Gott in uns völlig nach seinem Sinn handeln kann."
+    },
+    {
+      "id": "quote_052",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Kommt jetzt, edle Seelen, und schaut auf den Glanz, den ihr in euch selbst tragt!\n\nWenn ihr aber nicht euch selbst vollständig gehen lasst, wenn ihr nicht euch selbst ertränkt in diesem grundlosen See der Gottheit, dann könnt ihr nicht das göttliche Licht erkennen."
+    },
+    {
+      "id": "quote_053",
+      "type": "quote",
+      "author": "Teresa Von Avila",
+      "title": "TERESA VON AVILA",
+      "text": "Es ist sehr nützlich, dass jeder entsprechend seiner Situation versucht, sich der Dinge und der Geschäfte zu entledigen, die nicht nötig sind.\n\nDas ist von so großer Wichtigkeit, dass ich es für unmöglich halte, jemals die wesentlichen Stufen zu betreten, ohne damit zu beginnen."
+    },
+    {
+      "id": "quote_054",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Viele Male und auf vielerlei Weise hat Gott einst zu den Vätern gesprochen durch die Propheten; in dieser Endzeit aber hat er zu uns gesprochen durch den Sohn, den er zum Erben des Alls eingesetzt und durch den er auch die Welt erschaffen hat."
+    },
+    {
+      "id": "quote_055",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Jene Personen, die sich selbst von allem losgesagt haben und die selbst losgelassen sind und dabei niemals für einen einzigen Moment daran denken, was sie aufgegeben haben, diejenigen, die standfest sind, unbewegt in sich selbst und unveränderlich — solche Personen allein haben wirklich Loslösung erreicht."
+    },
+    {
+      "id": "quote_056",
+      "type": "quote",
+      "author": "Teresa Von Avila",
+      "title": "TERESA VON AVILA",
+      "text": "Sobald sie (die Meditation) sich auf dieser Stufe des Gebets findet, kann sie zahlreiche Handlungen hervorbringen mit dem Ziel, sie zu großen Werken für Gott zu motivieren und ihre Liebe zu ihm zu erwecken.\n\nAndere Werke vollendet sie, um das Wachsen der Tugenden zu begünstigen."
+    },
+    {
+      "id": "quote_057",
+      "type": "quote",
+      "author": "St. Isaac Der Syrer",
+      "title": "ST. ISAAC DER SYRER",
+      "text": "Sei dein eigener Verfolger, und du wirst deinen Feind durch dein Herannahen verjagen.\n\nVersöhne dich mit dir selbst, und Himmel und Erde werden sich mit dir versöhnen.\n\nDringe tief ein in dich selbst, fliehe gleichzeitig die Sünde, du wirst dabei den Weg der Erhebung finden."
+    },
+    {
+      "id": "quote_058",
+      "type": "quote",
+      "author": "St. Silouane L'Athonite",
+      "title": "ST. SILOUANE L'ATHONITE",
+      "text": "Der Herr ist barmherzig.\n\nMeine Seele weiß es, doch ist es nicht möglich, dies mit Worten zu beschreiben.\n\nEr ist unendlich sanftmütig und demütig, und wenn die Seele ihn sieht, verwandelt sie sich in ihn, wird ganz Liebe zum Nächsten, wird selbst sanftmütig und demütig."
+    },
+    {
+      "id": "quote_059",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Du musst ihn lieben, so weit er ein Nicht-Gott, ein Nicht-Intellekt ist, eine Nicht-Person, ein Nicht-Bild; um so mehr, so weit er ein reines Eines ist, klar, rein, getrennt von aller Dualität.\n\nUnd in diesem Einen müssen wir uns auf ewig im Abgrund zum Nichts versenken."
+    },
+    {
+      "id": "quote_060",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Ich werde Gott niemals darum bitten, sich selbst mir zu zeigen.\n\nAlles, worum ich bitte, ist, dass er mich rein und leer macht.\n\nEs ist nämlich Gottes eigene Natur, dass Er sich selbst jenen zeigt, die rein sind, und dass er jene erfüllt, die leer sind."
+    },
+    {
+      "id": "quote_061",
+      "type": "quote",
+      "author": "St Symeon Der Neue Theologe",
+      "title": "ST SYMEON DER NEUE THEOLOGE",
+      "text": "Du sollst nicht versuchen Gott mit den Händen deines Verstandes zu erfassen, denn Er ist unberührbar, und je mehr du versuchst und danach trachtest, Ihn zu berühren oder Ihn zu halten, desto weniger wirst du in dir haben und Er wird augenblicklich von dir gänzlich verschwinden."
+    },
+    {
+      "id": "quote_062",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Es liegt in der Natur der Liebe zu fließen und hervorzusprudeln aus zweien, die nur eins sind.\n\nEins als eins bringt nicht die Liebe hervor.\n\nZwei als zwei bringt nicht die Liebe hervor.\n\nDoch zwei als eins bringt notwendigerweise die Liebe hervor entsprechend ihrer Natur: drängend, inbrünstig."
+    },
+    {
+      "id": "quote_063",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Gott ist mit uns im Leiden.\n\nDas bedeutet, er selbst leidet mit uns.\n\nWer die Wahrheit kennt, weiß, dass ich die Wahrheit sage.\n\nGott leidet mit den Menschen, ja, er leidet nach seiner Art und Weise mehr, unvergleichlich mehr als derjenige, der leidet, der für ihn leidet."
+    },
+    {
+      "id": "quote_064",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Deshalb sage ich zu jedem Menschen, durch die Gnade, die mir gegeben ist, dass es an euch liegt, nicht an euch selbst mehr zu denken, als ihr denken sollt; sondern ihr sollt mit Mäßigung denken, gemäß dem, wie Gott das Maß des Glaubens jedem Menschen zugewiesen hat."
+    },
+    {
+      "id": "quote_065",
+      "type": "quote",
+      "author": "Seraphim Von Sarov",
+      "title": "SERAPHIM VON SAROV",
+      "text": "Wer zur vollkommenen Liebe zu Gott gelangt ist, lebt auf dieser Welt, als ob er nicht dort lebte.\n\nEr betrachtet sich als Fremder gegenüber dem, was er sieht, denn er erwartet geduldig das Unsichtbare...\n\nZu Gott hingezogen, sehnt er sich nach nichts Anderem, als ihn zu betrachten."
+    },
+    {
+      "id": "quote_066",
+      "type": "quote",
+      "author": "Upanishaden",
+      "title": "UPANISHADEN",
+      "text": "Mögen wir Körper und Geist einsetzen, um den Herrn der Liebe zu sehen, der in allem lebt.\n\nMögen wir immer mit unserem Geist um die selige Einheit mit dem Herrn bestrebt sein.\n\nMögen wir unsere Sinne üben, um dem Herrn zu dienen durch die Praxis der Meditation."
+    },
+    {
+      "id": "quote_067",
+      "type": "quote",
+      "author": "Teresa Von Avila",
+      "title": "TERESA VON AVILA",
+      "text": "Diejenigen, welche bereits zu beten begonnen haben, haben verstanden, wie wichtig es für sie ist, nicht auf den ersten Stufen stehen zu bleiben.\n\nAllerdings sind sie oft noch nicht entschlossen genug, nicht dort stehen zu bleiben, sie nehmen noch nicht von den Gelegenheiten Abstand, was höchst gefährlich ist."
+    },
+    {
+      "id": "quote_068",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Was ist es um die Natur der Seele?\n\nGebt hier gut Acht: Die letzte Gewissheit in der Seele ist die ganz einfache Natur der Seele.\n\nDiese Natur der Seele ist so zart, dass sie sich so wenig Gedanken um den Platz macht, als ob sie gar nicht dort wäre."
+    },
+    {
+      "id": "quote_069",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Niemals ist irgendetwas so ähnlich, so verwandt, so eins geworden mit einem anderen, wie die Seele mit Gott in dieser Geburt wird.\n\nIn dieser Geburt fließt Gott in die Seele mit einem solch blendenden Licht, dass Gott und die Seele zu einem gemeinsamen Geist, einer Substanz, einer Einheit verschmelzen."
+    },
+    {
+      "id": "quote_070",
+      "type": "quote",
+      "author": "Apostel Paulus",
+      "title": "APOSTEL PAULUS",
+      "text": "Deshalb lasst keinen Menschen über einen anderen Menschen triumphieren.\n\nWeil alle Dinge euer sind.\n\nOb Paulus oder Apollon oder Cephas oder die Welt oder das Leben oder der Tod oder die gegenwärtigen oder die zukünftigen Dinge: alles ist euer; Und Ihr seid des Christus, und Christus ist des Gottes."
+    },
+    {
+      "id": "quote_071",
+      "type": "quote",
+      "author": "St. Silouane L'Athonite",
+      "title": "ST. SILOUANE L'ATHONITE",
+      "text": "Vor dem Herrn bin ich schlecht, hässlicher als ein räudiger Hund, wegen meiner Sünden.\n\nAber ich habe Gott gebeten, sie mir zu vergeben.\n\nUnd da hat er mir nicht nur seine Verzeihung, sondern auch den Heiligen Geist zuteil werden lassen, und im Heiligen Geist habe ich Gott selbst erkannt."
+    },
+    {
+      "id": "quote_072",
+      "type": "quote",
+      "author": "Teresa Von Avila",
+      "title": "TERESA VON AVILA",
+      "text": "Seine Heiligkeit könnte uns keinen größeren Gefallen machen, als uns ein Leben zu schenken, das eine Imitation des Lebens seines geliebten Sohnes ist.\n\nIch halte dies für eindeutig, dass ein solcher Gefallen bedeuten würde, unsere Schwäche zu stärken, damit wir in der Lage sind, ihn in seinem großen Leiden nachzuahmen."
+    },
+    {
+      "id": "quote_073",
+      "type": "quote",
+      "author": "St Symeon Der Neue Theologe",
+      "title": "ST SYMEON DER NEUE THEOLOGE",
+      "text": "Wenn wir nicht gegenüber der Welt und den Dingen in der Welt sterben, wie sollen wir dann das Leben leben, das in Christus verborgen ist, wenn wir nicht im Namen Gottes gestorben sind.\n\nWie sollen wir über Gott kontemplieren, wie der heilige Symeon sagte, dass er in uns als Licht lebt?"
+    },
+    {
+      "id": "quote_074",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Was der Mensch liebt, ist er.\n\nLiebt er einen Stein, so ist er Stein; liebt er ein menschliches Wesen, so ist er ein menschliches Wesen.\n\nLiebt er Gott... nun, ich wage nicht fortzufahren, denn wenn ich sagte, dass er Gott ist, könntet ihr mich steinigen; doch verweise ich euch auf die Schrift."
+    },
+    {
+      "id": "quote_075",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Wenn die Seele völlig verloren ist, dann erkennt man, dass es das eigene Selbst war, das so lange vergeblich gesucht hat.\n\nDie Seele ist Gott.\n\nSie erfreut sich an höchstem Verzücken.\n\nSie ist sich selbst genug.\n\nSie scheint mit ihrem eigen Leuchten.\n\nSie entdeckt selbst, dass das Königreich Gottes sie selbst ist!"
+    },
+    {
+      "id": "quote_076",
+      "type": "quote",
+      "author": "Teresa Von Avila",
+      "title": "TERESA VON AVILA",
+      "text": "Christus hat niemanden auf Erden außer euch, keine Hände außer euren, keine Füße außer euren.\n\nDeine Augen sind es, durch die man auf Christi Erbarmen gegenüber dieser Welt blickt; Deine Füße sind es, mit denen Er herumgeht, um Gutes zu tun; Deine Hände sind es, mit denen er die Menschen jetzt segnet."
+    },
+    {
+      "id": "quote_077",
+      "type": "quote",
+      "author": "St. Silouane L'Athonite",
+      "title": "ST. SILOUANE L'ATHONITE",
+      "text": "Wenn die Gnade des Heiligen Geistes im Herzen eines Menschen wohnt, und sei es nur im kleinsten Ausmaß, weint dieser Mensch für alle Menschen.\n\nMehr noch, er hat Mitleid mit denen, die Gott nicht kennen oder ihm widerstehen.\n\nEr betet für sie Tag und Nacht, damit sie sich bekehren und Gott erkennen."
+    },
+    {
+      "id": "quote_078",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Werde wie ein Kind, mache dich taub und blind!\n\nSo dass dein ganzes Wesen ein Nichts wird, überschreite alles Wesen und alles Nichts!\n\nLass hinter dir Ort und Zeit, und lass auch die Bilder!\n\nGehst du auf keinem Weg, so wirst du auf dem schmalen Pfad bis zu den Spuren der Wüste gelangen."
+    },
+    {
+      "id": "quote_079",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "In Gott gibt es keine Sorge und kein Leiden und keine Betrübnis.\n\nWenn du frei sein möchtest von aller Betrübnis und allem Leiden, dann halte fest an Gott und wende dich Ihm gänzlich zu und zu niemandem sonst.\n\nTatsächlich kommt all dein Leiden davon: Dass du dich nicht Gott zuwendest und niemandem sonst."
+    },
+    {
+      "id": "quote_080",
+      "type": "quote",
+      "author": "St. Silouane L'Athonite",
+      "title": "ST. SILOUANE L'ATHONITE",
+      "text": "Wenn wir nicht für die Feinde beten, kann die Seele keinen Frieden haben.\n\nDie Seele, die Gott in seiner Gnade zu beten gelehrt hat, liebt leidenschaftlich alle Geschöpfe und ganz besonders den Menschen.\n\nAm Kreuz hat der Herr für die Menschen gelitten, und seine Seele hat die Agonie durchlebt für jeden von uns."
+    },
+    {
+      "id": "quote_081",
+      "type": "quote",
+      "author": "Teresa Von Avila",
+      "title": "TERESA VON AVILA",
+      "text": "Die Tür, durch die wir dieses Schloss betreten können, ist das Gebet.\n\nEs ist absurd zu glauben, wir könnten den Himmel betreten ohne zuerst unsere Seelen zu betreten — ohne uns selbst zu erkennen und über die Erbärmlichkeit unserer Natur nachzudenken und was wir Gott verdanken und ohne fortwährend um seine Gnade zu bitten."
+    },
+    {
+      "id": "quote_082",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Es gibt jetzt bestimmte Menschen, die sich aus Liebe von Dingen abwenden, die aber noch immer großen Schmerz dafür empfinden, was sie zurückgelassen haben.\n\nDiejenigen, die in Wirklichkeit verstehen, dass es absolut nichts bedeutet, wenn sie sich selbst aufgeben und auf alles verzichtet haben — diejenigen, die in dieser Weise leben, besitzen in Wirklichkeit alles."
+    },
+    {
+      "id": "quote_083",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Wir sollten lernen, Gott in allen Gaben und Werken zu sehen, ohne dabei mit irgendetwas zufrieden zu sein, noch durch etwas besonders angeregt zu sein.\n\nFür uns kann es keine Anheftung an eine bestimmte Weise des Verhaltens in diesem Leben geben, noch kann dies jemals richtig gewesen sein, egal wie erfolgreich wir waren oder nicht."
+    },
+    {
+      "id": "quote_084",
+      "type": "quote",
+      "author": "Teresa Von Avila",
+      "title": "TERESA VON AVILA",
+      "text": "Ich wiederhole: Es ist notwendig, dass eure Grundlage aus mehr besteht als Gebet und Kontemplation.\n\nWenn ihr nicht nach Tugenden strebt und sie auch praktiziert, dann werdet ihr immer Zwerge bleiben.\n\nSo seid also erfüllt mit Gebet, nicht um Vergnügung zu suchen, sondern um die Stärke des Dienens willen.\n\nMaria und Martha müssen sich vereinigen."
+    },
+    {
+      "id": "quote_085",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Wache zunächst darüber, dass deine äußeren Sinne ihre Funktionen ordnungsgemäß erfüllen.\n\nBedenke, dass das Böse sich dem Blick nicht weniger zeigt als das Gute.\n\nDas eine drängt sich den Ohren ganz genau so auf wie das andere.\n\nUnd das gilt für alle Sinne.\n\nDarum ist es nötig, sich mit allem Ernst auf das Gute zu richten!"
+    },
+    {
+      "id": "quote_086",
+      "type": "quote",
+      "author": "Teresa Von Avila",
+      "title": "TERESA VON AVILA",
+      "text": "Es ist sehr wichtig, Menschen mit Erfahrung zu fragen.\n\nWeil ihr nämlich sonst glauben werdet, dass ihr euch selbst großen Schaden zufügt, indem ihr eure notwendigen Besitzungen aufgebt.\n\nVorausgesetzt wir geben unser Gebet nicht auf, dann wird der Herr alles, was wir tun, zu unserem Vorteil umwandeln, sogar dann, wenn wir niemanden finden, der uns unterrichtet."
+    },
+    {
+      "id": "quote_087",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Einige einfache Menschen glauben, dass sie Gott sehen werden, als ob Er dort gerade steht und sie hier.\n\nEs ist nicht so.\n\nGott und ich, wir sind eines.\n\nIch bin so in Ihn verwandelt, dass Er mich zu einem Seienden mit Ihm selbst macht — nicht das Selbe.\n\nFür den lebendigen Gott gibt es in Wirklichkeit keine Unterscheidung!"
+    },
+    {
+      "id": "quote_088",
+      "type": "quote",
+      "author": "Seraphim Von Sarov",
+      "title": "Seraphim von Sarov",
+      "text": "Wer dem Weg des Aufmerksamseins folgt, darf sich nicht ausschließlich auf sein eigenes Verständnis verlassen; er muss sich vielmehr an den Schriften orientieren und die Bewegungen seines Herzens und seines Lebens vergleichen mit Leben und Wirken der Asketen, die ihm vorangegangen sind.\n\nAuf diese Weise ist es leichter, sich vor Schädlichem zu bewahren und die Wahrheit klar zu sehen."
+    },
+    {
+      "id": "quote_089",
+      "type": "quote",
+      "author": "St. Silouane L'Athonite",
+      "title": "ST. SILOUANE L'ATHONITE",
+      "text": "Der Herr liebt euch, und auch ihr lebt in der Liebe.\n\nSeid gehorsam gegenüber jeder Obrigkeit, demütiget eure Herzen, und der Heilige Geist wird in euch leben.\n\nEr kommt leise in die Seele, schenkt ihr den Frieden und bezeugt seinen Gruß ohne Worte.\n\nSingt Gott in Liebe und Demut des Geistes, denn dies ist es, was den Herrn erfreut."
+    },
+    {
+      "id": "quote_090",
+      "type": "quote",
+      "author": "St Symeon Der Neue Theologe",
+      "title": "ST SYMEON DER NEUE THEOLOGE",
+      "text": "Weder solltest du herumirren auf der Suche nach berühmten Mönchen, noch solltest du deren Leben erforschen.\n\nMit Gottes Gnade, wenn du dich auf einen spirituellen Vater verlässt, erzähl ihm nur von dir.\n\nWenn nicht, schau immer auf Ihn, als ob du Christus siehst, und bei allen Dingen erhalte Ihn als den Einen, der deine Sorgen und Gebrechen sieht."
+    },
+    {
+      "id": "quote_091",
+      "type": "quote",
+      "author": "St. Silouane L'Athonite",
+      "title": "ST. SILOUANE L'ATHONITE",
+      "text": "Der barmherzige Herr liebt seine Diener und schenkt ihnen auf Erden Betrübnis, damit die Seele in der Betrübnis die Demut lernt und sich dem Willen Gottes hingibt und damit sie im Schmerz die Ruhe findet, von welcher der Herr gesagt hat: Lernt von mir, dass ich sanftmütig und von Herzen demütig bin, und ihr werdet Ruhe für eure Seelen finden."
+    },
+    {
+      "id": "quote_092",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Sowie die Seele reiner und blößer und ärmer wird und weniger erschaffene Dinge besitzt und von all den Dingen befreit ist, die nicht Gott sind, erreicht sie Gott umso reiner und ist vollständiger in Ihm.\n\nUnd sie wird wirklich eins mit Gott, und sie schaut in Gott und Gott schaut auf sie, sozusagen von Angesicht zu Angesicht.\n\nZwei Bilder in eines verwandelt."
+    },
+    {
+      "id": "quote_093",
+      "type": "quote",
+      "author": "Franz Von Assisi",
+      "title": "FRANZ VON ASSISI",
+      "text": "Herr, mach mich zum Werkzeug Deines Friedens.\n\nWo Hass ist, lass mich Liebe säen; wo Unrecht, Vergebung; wo Zweifel, Glauben; wo Verzweiflung, Hoffnung; wo Finsternis, Licht; wo Traurigkeit, Freude.\n\nLass mich nicht so sehr trachten, getröstet zu werden, als zu trösten; verstanden zu werden, als zu verstehen; geliebt zu werden, als zu lieben.\n\nDenn wer hingibt, empfängt; wer vergisst, findet; wer verzeiht, dem wird verziehen; und wer stirbt, der erwacht zum ewigen Leben."
+    },
+    {
+      "id": "quote_094",
+      "type": "quote",
+      "author": "Meister Eckhart",
+      "title": "MEISTER ECKHART",
+      "text": "Auf die gleiche Weise, wie man diesen Menschen nicht daran hindern kann, dass er seine Aufmerksamkeit und sein Suchen und sein Vergnügen auf nichts anderes lenkt als auf Gott, auf die gleiche Weise wurde Gott eins mit diesem Menschen mit all seiner Aufmerksamkeit.\n\nUnd genauso, wie keine Vielfalt Gott stören kann, genauso wenig kann etwas diesen Menschen stören und teilen, weil er eins ist mit Ihm, wo alle Vielfalt eins ist — alles eine Vielfalt."
+    }
+  ]
+}
